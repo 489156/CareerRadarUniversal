@@ -1,26 +1,66 @@
 [
   {
-    "id": "alio-307709",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 경기지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
+    "id": "alio-307746",
+    "company": "한국조세재정연구원",
+    "title": "[한국조세재정연구원] 행정직(전문원) 신규인력채용",
+    "canonicalRole": "공공행정·경영기획",
     "occupation": "PLANNING",
     "industry": "공공기관 / 공기업",
-    "location": "인천 외 1 (수도권)",
+    "location": "세종 (지방 본사/지사)",
+    "commuteMinutes": 75,
+    "salaryMinManwon": 4200,
+    "salaryMaxManwon": 4800,
+    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 6,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "정규직",
+      "경력"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국조세재정연구원\n공고명: [한국조세재정연구원] 행정직(전문원) 신규인력채용\n고용형태: 정규직 (정규직)\n근무지: 세종",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307746",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": false,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "alio-307776",
+    "company": "국립암센터",
+    "title": "국립암센터 정규직 사무직 채용공고",
+    "canonicalRole": "공공행정·경영기획",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "경기 (수도권)",
     "commuteMinutes": 50,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryMinManwon": 4200,
+    "salaryMaxManwon": 4800,
+    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
     "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
+    "minYears": 2,
+    "maxYears": 6,
     "hasFixedOT": false,
     "fixedOTHours": 0,
     "tags": [
       "공공기관",
       "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
+      "정규직",
+      "경력"
     ],
     "pros": [
       "기획재정부 ALIO 100% 실공시 데이터",
@@ -29,64 +69,24 @@
     "gaps": [
       "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
     ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 경기지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 인천 외 1",
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 국립암센터\n공고명: 국립암센터 정규직 사무직 채용공고\n고용형태: 정규직 (정규직)\n근무지: 경기",
     "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307709",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307776",
     "sourceCategory": "PUBLIC",
     "isCompanyExclusive": true,
     "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
+    "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
-    "id": "alio-307733",
-    "company": "한전원자력연료주식회사",
-    "title": "2026년도 하반기 한전원자력연료(주) 신입직원 채용 공고(사무직, 기술직, 연구직_경력, 연구직_신입, 생산기술직, 장애, 취업지원대상)",
+    "id": "alio-307787",
+    "company": "근로복지공단",
+    "title": "[대전병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고",
     "canonicalRole": "청년인턴/행정지원",
     "occupation": "PLANNING",
     "industry": "공공기관 / 공기업",
-    "location": "대전 외 1 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(채용형) 외 1",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한전원자력연료주식회사\n공고명: 2026년도 하반기 한전원자력연료(주) 신입직원 채용 공고(사무직, 기술직, 연구직_경력, 연구직_신입, 생산기술직, 장애, 취업지원대상)\n고용형태: 청년인턴(채용형) 외 1\n근무지: 대전 외 1",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307733",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307722",
-    "company": "한국보훈복지의료공단",
-    "title": "[대구보훈병원] 청년인턴(보건) 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "대구 (지방 본사/지사)",
+    "location": "대전 (지방 본사/지사)",
     "commuteMinutes": 75,
     "salaryMinManwon": 2500,
     "salaryMaxManwon": 2800,
@@ -109,255 +109,54 @@
     "gaps": [
       "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
     ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국보훈복지의료공단\n공고명: [대구보훈병원] 청년인턴(보건) 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 대구",
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 근로복지공단\n공고명: [대전병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 대전",
     "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307722",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307787",
     "sourceCategory": "PUBLIC",
     "isCompanyExclusive": true,
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
-    "id": "alio-307712",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 광주지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "전북 외 2 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
+    "id": "deloitte-5264",
+    "company": "딜로이트 안진",
+    "title": "세무자문부문 Business Tax 2본부 경력직 회계사",
+    "canonicalRole": "Tax & Financial Advisory",
+    "occupation": "FINANCE",
+    "industry": "전문서비스 / 회계컨설팅",
+    "location": "서울 영등포구 여의도동",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 6500,
+    "salaryMaxManwon": 8800,
+    "salaryDisplay": "6,500 ~ 8,800만 원 (경력직)",
+    "salaryTier": "B",
+    "minYears": 3,
+    "maxYears": 10,
     "hasFixedOT": false,
     "fixedOTHours": 0,
     "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
+      "Big4 회계법인",
+      "정규직",
+      "여의도"
     ],
     "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
+      "글로벌 빅4 회계법인 커리어",
+      "체계적인 주니어/시니어 교육 프로그램"
     ],
     "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+      "직무별 상세 요건 확인 필요"
     ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 광주지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 전북 외 2",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307712",
-    "sourceCategory": "PUBLIC",
+    "rawText": "[딜로이트 안진 정규직 채용]\n세무자문부문 Business Tax 2본부 경력직 회계사\n상세 직무 내용 및 우대사항은 공고 원문 참조.",
+    "sourceName": "딜로이트 공식 채용 (WiseRecruit2)",
+    "jobUrl": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5264",
+    "sourceCategory": "CONSULTING",
     "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307713",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 대구지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "대구 외 1 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 대구지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 대구 외 1",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307713",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307714",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 대전지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "대전 외 2 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 대전지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 대전 외 2",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307714",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307715",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 부산지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "부산 외 2 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 부산지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 부산 외 2",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307715",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307717",
-    "company": "한국장애인고용공단",
-    "title": "[한국장애인고용공단 서울지역본부] 체험형 청년인턴 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "서울 외 1 (수도권)",
-    "commuteMinutes": 42,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 서울지역본부] 체험형 청년인턴 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 서울 외 1",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307717",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "alio-307631",
-    "company": "한국농촌경제연구원",
-    "title": "한국농촌경제연구원 2026년 제11차(재공모) 청년인턴(장애인 제한경쟁) 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "전남광주 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국농촌경제연구원\n공고명: 한국농촌경제연구원 2026년 제11차(재공모) 청년인턴(장애인 제한경쟁) 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 전남광주",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=307631",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
+    "sourceSystem": "WiseRecruit2 ATS",
+    "isEntryLevel": false,
+    "jobCategory": "FINANCE",
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5263",
@@ -396,7 +195,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5262",
@@ -435,7 +234,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5261",
@@ -475,7 +274,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5260",
@@ -514,7 +313,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5259",
@@ -553,7 +352,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5258",
@@ -592,7 +391,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5254",
@@ -631,7 +430,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5253",
@@ -670,7 +469,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "deloitte-5252",
@@ -709,46 +508,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
-  },
-  {
-    "id": "deloitte-5244",
-    "company": "딜로이트 안진",
-    "title": "세무자문부문 M&A Tax 경력직 회계사",
-    "canonicalRole": "Tax & Financial Advisory",
-    "occupation": "FINANCE",
-    "industry": "전문서비스 / 회계컨설팅",
-    "location": "서울 영등포구 여의도동",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 6500,
-    "salaryMaxManwon": 8800,
-    "salaryDisplay": "6,500 ~ 8,800만 원 (경력직)",
-    "salaryTier": "B",
-    "minYears": 3,
-    "maxYears": 10,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "Big4 회계법인",
-      "정규직",
-      "여의도"
-    ],
-    "pros": [
-      "글로벌 빅4 회계법인 커리어",
-      "체계적인 주니어/시니어 교육 프로그램"
-    ],
-    "gaps": [
-      "직무별 상세 요건 확인 필요"
-    ],
-    "rawText": "[딜로이트 안진 정규직 채용]\n세무자문부문 M&A Tax 경력직 회계사\n상세 직무 내용 및 우대사항은 공고 원문 참조.",
-    "sourceName": "딜로이트 공식 채용 (WiseRecruit2)",
-    "jobUrl": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5244",
-    "sourceCategory": "CONSULTING",
-    "isCompanyExclusive": true,
-    "sourceSystem": "WiseRecruit2 ATS",
-    "isEntryLevel": false,
-    "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-02"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "toss-8209047003",
@@ -951,46 +711,6 @@
     "publishedAt": "2026-11-30"
   },
   {
-    "id": "toss-8152756003",
-    "company": "토스뱅크",
-    "title": "수신상품 기획 담당자 (기업뱅킹)",
-    "canonicalRole": "Bank",
-    "occupation": "FINANCE",
-    "industry": "IT / 핀테크·금융",
-    "location": "서울 강남구 테헤란로 (역삼)",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 7000,
-    "salaryMaxManwon": 11000,
-    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
-    "salaryTier": "A",
-    "minYears": 7,
-    "maxYears": 12,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "핀테크/유니콘",
-      "정규직",
-      "Bank",
-      "경력"
-    ],
-    "pros": [
-      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
-      "비포괄임금 및 경쟁력 있는 총보상"
-    ],
-    "gaps": [
-      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
-    ],
-    "rawText": "합류하게 될 팀에 대해 알려드려요 \n\n \n 토스뱅크가 기업 금융이라는 새로운 사업에 진출하는 과정에서, 그 기반을 주도적으로 만들어 가고 있는 팀이에요.\n\n 프로덕트 오너, 디자이너, 개발자 등 메이커들과 한 팀으로 일하며, 제품의 시작부터 끝까지 직접 기획하고, 구현하고, 테스트하고, 출시해요. 출시 이후의 성과까지 책임지는 완결성을 가지고 일해요.\n\n 기업 금융 시장에 새로운 경험과 가치를 제공한다는 목표를 향해 빠르게 달려 나가고 있어요. 새로운 시장을 처음부터 만들어 가는 재미와 보람을 함께 느낄 수 있어요.\n\n \n 합류하면 함께할 업무예요 \n\n \n 토스뱅크 기업뱅킹의 수신상품을 만드는 과정 전반을 담당하며, 기업 고객을 위한 수신상품을 성공적으로 출시하고 운영/관리하기 위해 필요한 업무들을 수행해요.\n\n 법인 입출금통장을 시작으로, 예금 등 기업 고객을 위한 수신 상품 라인업 확장을 주도해요.\n\n 수신 상품을 기획하고 정책을 수립하며, 이 과정에서 유관 부서 및 감독 당국 등과의 커뮤니케이션을 담당해요.\n\n 기업뱅킹 수신상품 규정과 지침을 수립하고 관리해요.\n\n \n 이런 분과 함께하고 싶어요 \n\n \n 은행, 금융권에서 수신 상품을 7년 이상 기획하고 운영해보신 분이 필요해요. 특히 기업뱅킹 또는 법인 고객 대상 수신 상품 경험이 있는 분을 찾고 있어요.\n\n 새로운 수신 상품을 직접 기획하고 출시까지 이끌어본 경험이 있는 분이 필요해요.\n\n 수신 상품에 대한 전반적인 이해와 함께 관련 정책, 규정에 대한 이해가 있으신 분이 필요해요.\n\n 상품의 성공을 위한 전략과 실행 방안을 고민하고, 실제 성과로 만들어보신 분을 기대해요.\n\n IT와의 협업 경험을 가지고 계신 분, 나아가 비효율에 대한 고민을 바탕으로 더 나은 제품을 위해 많은 의견과 변화를 만들어보신 분을 기대해요.\n\n 비대면, 모바일 수신 프로세스에 대한 고민이나 실제 운영하며 개선해보신 경험이 있다면 좋아요.\n\n \n 이력서는 이렇게 작성하시는 걸 추천해요 \n\n \n 주도하여 출시 또는 운영하셨던 수신 상품과 담당 업무 내용을 구체적으로 기술해 주세요.\n\n 상품에 대해 직접 기획하고 요건을 정의하고 정책을 수립한 사례가 있다면 상세한 내용을 기술해 주세요.\n\n 기업뱅킹 또는 법인 고객 대상 상품 경험이 있다면 함께 적어주세요.\n\n 단순한 이력 나열 보다는 제품 기획, 운영, 출시 과정에서 기여했던 부분은 무엇인지 / 성과는 어떠했는지를 구체적으로 공",
-    "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=8152756003",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Toss Greenhouse ATS",
-    "isEntryLevel": false,
-    "jobCategory": "FINANCE",
-    "publishedAt": "2026-11-30"
-  },
-  {
     "id": "toss-8169190003",
     "company": "토스",
     "title": "회계 담당자 (Accounting Manager) (페이먼츠)",
@@ -1060,7 +780,7 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "호주 시드니 오피스 현지 근무 포지션입니다. This role is based in Sydney, Australia. \n\n \n\n About Toss \n\n \n Toss is South Korea's leading financial super app, trusted by over 20 million users and backed by a fully licensed financial group. Guided by our mission to remove financial friction and redesign financial services from the ground up, Toss continues to transform the finance industry through innovation and simplicity.\n\n As Toss expands into Australia, Toss AU is establishing its regulated presence as a remittance service provider registered with the Australian Transaction Reports and Analysis Centre (AUSTRAC), as one of the key hubs of Toss's global expansion. This role contributes to building the AML/CTF (Anti-Money Laundering and Counter-Terrorism Financing) operational foundation of Toss AU from an early stage of its market entry.\n\n \n \n\n About the Role \n\n \n The AML/CTF Operations Analyst reports to the Toss AU AML/CTF Compliance Officer and takes ownership of the day to day AML/CTF operations of Toss AU. The role covers customer due diligence (KYC/CDD/ECDD), transaction monitoring, sanctions and Politically Exposed Persons (PEP) screening, and Suspicious Matter Report (SMR) support activities,",
+    "rawText": "호주 현지 근무 포지션입니다. This role is based in Australia. \n\n \n\n About Toss \n\n \n Toss is South Korea's leading financial super app, trusted by over 20 million users and backed by a fully licensed financial group. Guided by our mission to remove financial friction and redesign financial services from the ground up, Toss continues to transform the finance industry through innovation and simplicity.\n\n As Toss expands into Australia, Toss AU is establishing its regulated presence as a remittance service provider registered with the Australian Transaction Reports and Analysis Centre (AUSTRAC), as one of the key hubs of Toss's global expansion. This role contributes to building the AML/CTF (Anti-Money Laundering and Counter-Terrorism Financing) operational foundation of Toss AU from an early stage of its market entry.\n\n \n \n\n About the Role \n\n \n The AML/CTF Operations Analyst reports to the Toss AU AML/CTF Compliance Officer and takes ownership of the day to day AML/CTF operations of Toss AU. The role covers customer due diligence (KYC/CDD/ECDD), transaction monitoring, sanctions and Politically Exposed Persons (PEP) screening, and Suspicious Matter Report (SMR) support activities, handling alerts",
     "sourceName": "토스 공식 채용관",
     "jobUrl": "https://toss.im/career/job-detail?job_id=8208953003",
     "sourceCategory": "GLOBAL_TECH",
@@ -1068,7 +788,47 @@
     "sourceSystem": "Toss Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-11-30"
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "toss-8175385003",
+    "company": "토스",
+    "title": "AML Manager (페이먼츠)",
+    "canonicalRole": "AML",
+    "occupation": "FINANCE",
+    "industry": "IT / 핀테크·금융",
+    "location": "서울 강남구 테헤란로 (역삼)",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 7000,
+    "salaryMaxManwon": 11000,
+    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
+    "salaryTier": "A",
+    "minYears": 5,
+    "maxYears": 10,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "핀테크/유니콘",
+      "정규직",
+      "AML",
+      "경력"
+    ],
+    "pros": [
+      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
+      "비포괄임금 및 경쟁력 있는 총보상"
+    ],
+    "gaps": [
+      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
+    ],
+    "rawText": "합류하게 될 팀에 대해 알려드려요\n\n \n AML Manager 포지션은 Anti-money Laundering Team에 속해 있어요.\n\n 비바리퍼블리카(토스코어) 소속으로 합류하며 AML Team(페이먼츠)로 파견되어 토스페이먼츠와 관련된 업무를 담당해요.\n\n AML 정책 및 규제 대응부터 KYC, 의심거래 모니터링과 보고까지 AML 업무 전반을 담당해요.\n\n AML 이슈를 선제적으로 발견하고 대응 방향을 제안해, 보고책임자가 빠르고 정확하게 판단할 수 있도록 지원해요.\n\n 실무 운영 경험을 바탕으로 AML 업무프로세스와 내부통제 체계를 개선하고 고도화해요.\n\n \n 합류하시면 함께 할 업무예요\n\n \n AML 업무프로세스를 점검하고, 운영 과정에서 발견한 개선 과제를 주도적으로 해결해요.\n\n KYC 이행 데이터의 완전성과 정확성을 관리해요.\n\n 의심거래 모니터링 룰의 적정성을 점검하고 개선해요.\n\n \n 이런 분과 함께하고 싶어요\n\n \n 금융회사 등에서 AML 업무를 5년 이상 경험하신 분을 찾고 있어요.\n\n KYC와 STR 등 AML 실무를 직접 수행해 보신 분이 필요해요.\n\n AML 업무프로세스의 개선 과제를 발견하고, 실제 개선이나 고도화로 연결해 본 경험이 있는 분을 찾고 있어요.\n\n \n 이력서는 이렇게 작성하시는 걸 추천해요\n\n \n 정책 및 규제 대응, KYC, STR 등 업무단위별로 직접 수행한 업무와 책임과 권한, 수행 기간을 구체적으로 작성해 주세요.\n\n AML 프로세스를 개선하거나 고도화한 경험이 있다면, 해결하고자 한 문제와 본인의 역할, 실행 과정 및 결과를 작성해 주세요.\n\n \n 토스로의 합류 여정\n\n \n 서류접수 &gt; 전화 인터뷰 &gt; 직무 인터뷰 &gt; 문화적합성 인터뷰 &gt; 레퍼런스 체크 &gt; 처우협의 &gt; 최종합격 및 입사\n\n \n 함께할 동료를 위한 한 마디\n\n \n \"AML팀의 역할은 규제를 지키는 것과 비즈니스가 원활하게 진행되도록 돕는 것, 이 두 가지를 동시에 해내는 일이라고 생각해요.\"\n\n \n 두 가지 사이에서 균형을 잡는 일은 무척 어려운 일이지만, 그래서 더 의미 있다고 생각해요. 원칙과 비즈니스 사이에서 끊임없이 고민하고 더 나은 답을 찾아가는 것, 그것이 저희 팀이 일하는 방식입니다. 토스의 AML팀원들이 무엇을 하고 있고 어디로 향하고 있는지 알고 싶다면 지금 바로 합류하세요!",
+    "sourceName": "토스 공식 채용관",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=8175385003",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Toss Greenhouse ATS",
+    "isEntryLevel": false,
+    "jobCategory": "FINANCE",
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "toss-6520290003",
@@ -1271,46 +1031,6 @@
     "publishedAt": "2026-11-30"
   },
   {
-    "id": "toss-7701589003",
-    "company": "토스뱅크",
-    "title": "Communications Manager",
-    "canonicalRole": "PR",
-    "occupation": "MARKETING",
-    "industry": "IT / 핀테크·금융",
-    "location": "서울 강남구 테헤란로 (역삼)",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 7000,
-    "salaryMaxManwon": 11000,
-    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
-    "salaryTier": "A",
-    "minYears": 7,
-    "maxYears": 12,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "핀테크/유니콘",
-      "정규직",
-      "PR",
-      "경력"
-    ],
-    "pros": [
-      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
-      "비포괄임금 및 경쟁력 있는 총보상"
-    ],
-    "gaps": [
-      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
-    ],
-    "rawText": "합류하게 될 팀에 대해 알려드려요\n\n \n 토스뱅크의 Communications Manager는 미디어를 비롯한 대외 주요 기관 및 이해관계자와의 커뮤니케이션 전략을 수립하고 실행하는 Communications팀에 속해 있어요.\n\n 토스뱅크의 다양한 팀과 협업하며 대응 체계를 구축하고 있어요.\n\n 제품을 만드는 Squad는 물론, 대외 정책을 담당하는 Public Affairs팀, 토스뱅크의 전략을 고민하는 Strategy Division 등 여러 부서와 수시로 소통하며, 각종 이슈에 유기적으로 대응하고 있어요.\n\n 10년차 이상의 경력을 가진 분들로 구성되어 있고, 금융권·언론사 등 다양한 배경의 커뮤니케이션 및 PR 전문가들이 함께하고 있어요.\n\n \n 합류하면 함께할 업무예요\n\n \n 금융 정책·규제 환경과 여론 흐름을 분석해 토스뱅크에 유리한 내러티브를 설계하고, 대내외 커뮤니케이션 전략 및 메시지 가이드라인을 수립해요.\n\n 보도자료, 경영진 메시지, 위기 대응 입장문, 발표 덱 등 다양한 형식의 대외 콘텐츠를 직접 기획하고 완성해요.\n\n 경쟁사와 차별화되는 포맷과 메시지로 기자간담회 등 프레스행사를 기획하고 실행해요.\n\n 주요 매체 및 기자들과 신뢰 기반의 미디어 릴레이션을 주도하고, 위기 상황 발생 시 커뮤니케이션 전략 수립과 실행을 리드해요.\n\n \n 이런 분과 함께하고 싶어요\n\n \n 언론 또는 커뮤니케이션/PR 분야 7년 이상 경력자로, 금융·핀테크에 대한 이해도와 주요 매체 기자들과의 실질적인 네트워크를 보유한 분이 필요해요.\n\n 보도자료부터 발표 덱까지 형식을 가리지 않고 단독으로 완성하고, 차별화된 포맷의 프레스행사를 기획·실행한 경험이 있는 분이 필요해요.\n\n 정책·여론 환경을 읽고 선제적으로 의제를 설계하는 전략적 커뮤니케이션 역량을 갖춘 분이 필요해요.\n\n AI를 업무에 실질적으로 통합하고, 팀의 일하는 방식을 혁신할 의지와 실행력이 있는 분이 필요해요.\n\n 높은 실무 역량을 바탕으로 팀의 리더로 성장하겠다는 열정과 포텐셜을 가진 분이 필요해요.\n\n 팀을 이끌어본 경험이 있는 분이라면 더욱 환영해요.\n\n \n 이력서는 이렇게 작성하시는 걸 추천해요\n\n \n PR 및 리스크 관리 경험에 대한 구체적이고 사실적인 경험을 적어주세요. 실제 미디어에 노출됐던 사례와 이를 해결하기 위해 본인이 주도적으로 했던 노력을 보여주시면 좋아요.\n\n 자신이 하는 일에 대한 열의와 전문성을 보여주세요. 다른 사람들이 ",
-    "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=7701589003",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Toss Greenhouse ATS",
-    "isEntryLevel": false,
-    "jobCategory": "MARKETING",
-    "publishedAt": "2026-11-30"
-  },
-  {
     "id": "toss-5595380003",
     "company": "토스",
     "title": "Communications Manager",
@@ -1351,11 +1071,11 @@
     "publishedAt": "2026-12-02"
   },
   {
-    "id": "toss-7203827003",
-    "company": "토스",
-    "title": "CEO Staff",
-    "canonicalRole": "HR",
-    "occupation": "PLANNING",
+    "id": "toss-7701589003",
+    "company": "토스뱅크",
+    "title": "Communications Manager",
+    "canonicalRole": "PR",
+    "occupation": "MARKETING",
     "industry": "IT / 핀테크·금융",
     "location": "서울 강남구 테헤란로 (역삼)",
     "commuteMinutes": 48,
@@ -1363,14 +1083,14 @@
     "salaryMaxManwon": 11000,
     "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
     "salaryTier": "A",
-    "minYears": 1,
-    "maxYears": 10,
+    "minYears": 7,
+    "maxYears": 12,
     "hasFixedOT": false,
     "fixedOTHours": 0,
     "tags": [
       "핀테크/유니콘",
       "정규직",
-      "HR",
+      "PR",
       "경력"
     ],
     "pros": [
@@ -1380,15 +1100,15 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "합류하게 될 팀에 대해 알려드려요 \n\n \n 토스팀의 CEO Staff 포지션은, 리더십과 가장 가까운 위치에서 그들의 의사결정을 이해하고 함께 뛰는 러닝메이트의 역할을 추구해요. 리더십의 관점에서 바라본 기업 운영의 전반을 경험하고 이를 통해 압축적인 성장과 성취를 이뤄내고 싶으신 분들에게 추천해요!\n\n \n \n\n 합류하면 함께 할 업무예요 \n\n \n 토스팀 리더십(C-Suite)의 시간이 전략적으로 쓰일 수 있도록 우선순위에 기반하여 일정을 조율해요.\n\n 리더십 내부 미팅에 참여해 주요 논의 사항을 체계적으로 정리해, 이행을 위한 후속 관리 및 실행을 지원해요.\n\n 리더십의 외부 일정에 함께하며 목표로 하는 일정을 성공적으로 수행할 수 있도록 담당자들과의 사전 조율과 현장 수행을 진행해요.\n\n 거버넌스 및 컴플라이언스 관련 리스크를 담당팀과 함께 점검하고, 이에 기반한 업무 프로세스를 기획하고 실행해요.\n\n 리더 및 조직과 관련된 내부 변화와 외부 동향을 주기적으로 파악하고, 전략적인 판단을 통한 리더십의 지원 영역을 발굴해요.\n\n 조직 전반의 동기부여 관리를 위한 행사나 장치를 고민하고 기획해요.\n\n \n \n\n 이런 분과 함께하고 싶어요 \n\n \n 미팅의 목적과 맥락을 이해하고, 이에 맞는 장소와 수행 전략을 주도적으로 세워 본 경험이 있는 분\n\n 거버넌스 및 컴플라이언스 리스크 관련 이슈를 검토해보거나 처리해본 경험이 있으신 분\n\n 다양한 내·외부 관계들간의 복잡한 이해관계를 파악하고, 상황에 맞는 전략적 판단과 커뮤니케이션을 수행할 수 있는 분\n\n 조직의 동기부여나 비즈니스 관계 관리에 대한 문제를 고민해보거나, 이를 성공적으로 해결해본 경험이 있으신 분\n\n 제품, 비즈니스, 재무, 인사 등 특정 도메인에 대해 1년 이상 실무 경험이 있거나, 빠르게 이해하고 소화할 수 있는 분\n\n 해외 파트너와의 이메일 커뮤니케이션이나 대면 대응이 가능한 영어 실력을 갖춘 분\n\n \n \n\n 이력서는 이렇게 작성하시는 걸 추천해요. \n\n \n 빠른 학습을 통해 새로운 환경에서 성과를 만들어 낸 경험이 있다면 함께 작성해 주세요.\n\n 예상치 못한 상황에서 문제를 신속하게 파악하고, 기지를 발휘해 위기를 극복한 경험이 있다면 자유롭게 적어 주세요.\n\n 내외부 이해관계자와의 관계를 체계적으로 정리하고 이를 전략적으로 관리해 본 경험을 적어주세요.\n\n 특정 사안에 내재된 리스크를 사전에 감지하고, 이를 효과적으로 대응해 온 경험이 있다면 ",
+    "rawText": "합류하게 될 팀에 대해 알려드려요\n\n \n 토스뱅크의 Communications Manager는 미디어를 비롯한 대외 주요 기관 및 이해관계자와의 커뮤니케이션 전략을 수립하고 실행하는 Communications팀에 속해 있어요.\n\n 토스뱅크의 다양한 팀과 협업하며 대응 체계를 구축하고 있어요.\n\n 제품을 만드는 Squad는 물론, 대외 정책을 담당하는 Public Affairs팀, 토스뱅크의 전략을 고민하는 Strategy Division 등 여러 부서와 수시로 소통하며, 각종 이슈에 유기적으로 대응하고 있어요.\n\n 10년차 이상의 경력을 가진 분들로 구성되어 있고, 금융권·언론사 등 다양한 배경의 커뮤니케이션 및 PR 전문가들이 함께하고 있어요.\n\n \n 합류하면 함께할 업무예요\n\n \n 금융 정책·규제 환경과 여론 흐름을 분석해 토스뱅크에 유리한 내러티브를 설계하고, 대내외 커뮤니케이션 전략 및 메시지 가이드라인을 수립해요.\n\n 보도자료, 경영진 메시지, 위기 대응 입장문, 발표 덱 등 다양한 형식의 대외 콘텐츠를 직접 기획하고 완성해요.\n\n 경쟁사와 차별화되는 포맷과 메시지로 기자간담회 등 프레스행사를 기획하고 실행해요.\n\n 주요 매체 및 기자들과 신뢰 기반의 미디어 릴레이션을 주도하고, 위기 상황 발생 시 커뮤니케이션 전략 수립과 실행을 리드해요.\n\n \n 이런 분과 함께하고 싶어요\n\n \n 언론 또는 커뮤니케이션/PR 분야 7년 이상 경력자로, 금융·핀테크에 대한 이해도와 주요 매체 기자들과의 실질적인 네트워크를 보유한 분이 필요해요.\n\n 보도자료부터 발표 덱까지 형식을 가리지 않고 단독으로 완성하고, 차별화된 포맷의 프레스행사를 기획·실행한 경험이 있는 분이 필요해요.\n\n 정책·여론 환경을 읽고 선제적으로 의제를 설계하는 전략적 커뮤니케이션 역량을 갖춘 분이 필요해요.\n\n AI를 업무에 실질적으로 통합하고, 팀의 일하는 방식을 혁신할 의지와 실행력이 있는 분이 필요해요.\n\n 높은 실무 역량을 바탕으로 팀의 리더로 성장하겠다는 열정과 포텐셜을 가진 분이 필요해요.\n\n 팀을 이끌어본 경험이 있는 분이라면 더욱 환영해요.\n\n \n 이력서는 이렇게 작성하시는 걸 추천해요\n\n \n PR 및 리스크 관리 경험에 대한 구체적이고 사실적인 경험을 적어주세요. 실제 미디어에 노출됐던 사례와 이를 해결하기 위해 본인이 주도적으로 했던 노력을 보여주시면 좋아요.\n\n 자신이 하는 일에 대한 열의와 전문성을 보여주세요. 다른 사람들이 ",
     "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=7203827003",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=7701589003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
     "isEntryLevel": false,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-01"
+    "jobCategory": "MARKETING",
+    "publishedAt": "2026-11-30"
   },
   {
     "id": "toss-8011145003",
@@ -1511,9 +1231,9 @@
     "publishedAt": "2026-12-01"
   },
   {
-    "id": "toss-8007757003",
+    "id": "toss-8011150003",
     "company": "토스",
-    "title": "Commerce Planning Manager",
+    "title": "Commerce Risk & Cost manager",
     "canonicalRole": "Strategy",
     "occupation": "PLANNING",
     "industry": "IT / 핀테크·금융",
@@ -1540,9 +1260,49 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "[토스] Commerce Planning Manager (Strategy)",
+    "rawText": "[토스] Commerce Risk & Cost manager (Strategy)",
     "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=8007757003",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=8011150003",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Toss Greenhouse ATS",
+    "isEntryLevel": false,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-11-30"
+  },
+  {
+    "id": "toss-8206880003",
+    "company": "토스",
+    "title": "Commerce Seller Compliance Manager",
+    "canonicalRole": "Strategy",
+    "occupation": "PLANNING",
+    "industry": "IT / 핀테크·금융",
+    "location": "서울 강남구 테헤란로 (역삼)",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 7000,
+    "salaryMaxManwon": 11000,
+    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 8,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "핀테크/유니콘",
+      "정규직",
+      "Strategy",
+      "경력"
+    ],
+    "pros": [
+      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
+      "비포괄임금 및 경쟁력 있는 총보상"
+    ],
+    "gaps": [
+      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
+    ],
+    "rawText": "[토스] Commerce Seller Compliance Manager (Strategy)",
+    "sourceName": "토스 공식 채용관",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=8206880003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
@@ -1711,8 +1471,8 @@
     "publishedAt": "2026-11-30"
   },
   {
-    "id": "toss-7967885003",
-    "company": "토스플레이스",
+    "id": "toss-5126846003",
+    "company": "토스",
     "title": "HRBP",
     "canonicalRole": "HR",
     "occupation": "HR",
@@ -1740,9 +1500,9 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "토스플레이스의 HRBP는 이렇게 일해요 \n\n \n 토스플레이스 HRBP는 담당 조직의 CHRO로서 큰 역할과 책임을 갖고 있어요.\n\n CEO, Head를 포함한 리더십 그룹과 긴밀하게 커뮤니케이션하며, 수평적 구조 안에서 유연하게 일해요.\n\n 전략적 비즈니스 파트너로서 입사부터 퇴직까지 HR 전체 Cycle의 모든 DRI를 가지고 담당 조직, 나아가 토스 커뮤니티 전체의 성장과 성공을 견인해요.\n\n 제도를 운영하는 데서 멈추지 않고, 조직의 방향성과 주요 의사결정에 직접 참여해요.\n\n \n \n\n 합류하게 될 팀에 대해 알려드려요 \n\n \n 토스플레이스 HRBP는 Recruiting Business Partner, HR Coordinator, Culture Business Partner와 함께 토스플레이스 People &amp; Culture Team에 속해 있어요.\n\n CEO, Head를 포함한 리더십 그룹과 긴밀하게 커뮤니케이션하며, 수평적 구조 안에서 담당 조직의 구성원, 동료 HRBP, Recruiting Business Partner, Culture Business Partner들과 협업해요.\n\n 토스플레이스는 지금도 빠르게 성장하고 있어요. 이미 만들어진 제도를 운영하는 단계가 아니라, 성장 속도에 맞춰 조직과 제도를 계속 다시 설계하는 단계예요.\n\n \n \n\n 합류하면 함께 할 업무예요 \n\n \n 담당 조직의 성장 단계에 맞춘 조직 설계 및 개편\n\n \n 조직의 성장 단계에 맞춰 조직 구조를 설계하고, 필요한 시점에 개편을 주도해요.\n\n 조직이 커지면서 새롭게 생기는 이슈를 먼저 발견하고, 일회성 대응이 아닌 구조로 풀어내요.\n\n \n\n 리더십·현업과의 Business Partnering\n\n \n Business Partner로서 조직의 성공을 견인하기 위해 리더십 그룹과 주기적인 Discussion을 통해 최적의 솔루션을 도출해요.\n\n 담당 조직의 팀원들과도 가까이에서 일하며, 조직의 문제를 HR 관점을 넘어 사업 맥락까지 읽고 해결해 나가요.\n\n \n\n HR Cycle 전반의 DRI\n\n \n 담당 조직의 인력 계획과 배치, 조직 및 직무설계, 경력개발, 평가·보상, 리더십 코칭 등 HR Cycle 전반에 대한 DRI를 가지고 주도적으로 실행해요.\n\n \n\n 전사 차원의 HR 전략·제도 기획\n\n \n 사업과 현업에 대한 깊이 있는 이해를 바탕으로, 토스플레이스의 지속가능한 혁신을 뒷받침할 HR 전략을 수립하고 제도를 기",
+    "rawText": "토스의 HRBP는 이렇게 일해요 \n\n \n 토스의 HRBP는 담당 조직의 CHRO로서 높은 자율성과 책임을 가지고 HR 전략을 설계하고 실행해요.\n\n CEO, Head를 포함한 리더십 그룹과 긴밀하게 커뮤니케이션하며, 전략적 비즈니스 파트너로서 조직의 문제를 발견하고 해결해요. 이 과정에서 HRBP 동료들과 긴밀하게 협력하며 필요한 의사결정을 함께 이끌어가요.\n\n 입사부터 퇴직까지 HR 전체 Cycle에 대한 DRI를 가지고, 담당 조직뿐 아니라 토스 커뮤니티 전체의 성장과 성공을 견인해요.\n\n 담당하는 비즈니스와 조직의 상황에 맞는 HR 아젠다를 직접 발굴하고 해결하며 토스의 제품·서비스와 비즈니스가 국내·외에서 빠르게 성장할 수 있도록 지원해요.\n\n \n \n\n 합류하게 될 팀에 대해 알려드려요 \n\n \n 토스 HRBP 포지션은 People Tribe에 속해 있으며, 담당 조직의 구성원들, 동료 HRBP, CoE 조직 등 다양한 이해관계자와 긴밀하게 협업해요.\n\n 8~17년 차 경력의 멤버들로 구성되어 있으며, 외국계, 대기업, 스타트업 등 다양한 백그라운드와 경험을 가진 동료들로 구성되어 있어요.\n\n 각자의 역할을 수행하는 데 그치지 않고, 서로의 경험과 지혜를 모아 더 나은 해답을 만들어가요. 동료의 고민을 함께 고민하고, 서로의 성과를 함께 기뻐하는 문화 속에서 일하며 성장하고 있어요.\n\n 빠르게 변화하고 확장하는 비즈니스와 함께 토스팀의 Next Stage를 만들어갈 HRBP 동료를 기다리고 있어요.\n\n \n \n\n 합류하면 함께 할 업무예요 \n\n \n CoE와 협업하여 토스 및 각 계열사의 HR 제도/전략을 기획하고, 지속적으로 개선/운영해요.\n\n 담당 조직의 Business Partner로서 리더십 그룹과 주기적인 Discussion을 통해 Insight를 도출하고 최적의 솔루션을 이끌어내요.\n\n 담당 조직 및 비즈니스에 대한 깊이 있는 이해를 바탕으로, 인력계획/경력개발/성과관리/보상/리더십 코칭 등 HR Cycle 전반에 DRI를 가지고 주도적으로 실행해요.\n\n 비즈니스 목표 달성에 최적화된 환경을 만들기 위해 적합한 인재가 적재적소에서 성과를 낼 수 있도록 상시적으로 조직 구조를 Redesign 하고 구성원들을 효과적으로 배치해요.\n\n Global 조직을 담당하는 경우, 제품·서비스의 해외 런칭과 해외 법인 설립을 지원하고, 현지 리더십과 협업하며 각 국가와 비즈니스의 특성을 반영한 HR 제도를 설계해요",
     "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=7967885003",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=5126846003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
@@ -1787,7 +1547,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-6645636003",
@@ -1826,7 +1586,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-5004587003",
@@ -1865,7 +1625,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-6682245003",
@@ -1904,7 +1664,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-4519954003",
@@ -1943,7 +1703,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": true,
     "jobCategory": "HR",
-    "publishedAt": "2026-12-01"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-6043519003",
@@ -1982,7 +1742,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
   },
   {
     "id": "daangn-5811688003",
@@ -2021,7 +1781,124 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-11-29"
+    "publishedAt": "2026-12-03"
+  },
+  {
+    "id": "woowahan-R2610020",
+    "company": "우아한형제들 (배달의민족)",
+    "title": "재무기획(Finance Excellence)",
+    "canonicalRole": "재무기획(Finance Excellence)",
+    "occupation": "FINANCE",
+    "industry": "IT / 이커머스 플랫폼",
+    "location": "서울 송파구 올림픽로 (잠실)",
+    "commuteMinutes": 52,
+    "salaryMinManwon": 6500,
+    "salaryMaxManwon": 9500,
+    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
+    "salaryTier": "B",
+    "minYears": 10,
+    "maxYears": 15,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "플랫폼",
+      "정규직",
+      "경력 10년+"
+    ],
+    "pros": [
+      "주 35시간 유연근무제 및 비포괄임금",
+      "대규모 커머스·배달 트래픽/운영 환경"
+    ],
+    "gaps": [
+      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
+    ],
+    "rawText": "[우아한형제들 정규직 채용]\n재무기획(Finance Excellence)",
+    "sourceName": "우아한형제들 채용관",
+    "jobUrl": "https://career.woowahan.com/recruitment/R2610020/detail",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Woowahan ATS",
+    "isEntryLevel": false,
+    "jobCategory": "FINANCE",
+    "publishedAt": "2026-12-03 19:22:17"
+  },
+  {
+    "id": "woowahan-R2612003",
+    "company": "우아한형제들 (배달의민족)",
+    "title": "CRM마케팅",
+    "canonicalRole": "CRM마케팅",
+    "occupation": "MARKETING",
+    "industry": "IT / 이커머스 플랫폼",
+    "location": "서울 송파구 올림픽로 (잠실)",
+    "commuteMinutes": 52,
+    "salaryMinManwon": 6500,
+    "salaryMaxManwon": 9500,
+    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
+    "salaryTier": "B",
+    "minYears": 8,
+    "maxYears": 15,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "플랫폼",
+      "정규직",
+      "경력 8년+"
+    ],
+    "pros": [
+      "주 35시간 유연근무제 및 비포괄임금",
+      "대규모 커머스·배달 트래픽/운영 환경"
+    ],
+    "gaps": [
+      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
+    ],
+    "rawText": "[우아한형제들 정규직 채용]\nCRM마케팅",
+    "sourceName": "우아한형제들 채용관",
+    "jobUrl": "https://career.woowahan.com/recruitment/R2612003/detail",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Woowahan ATS",
+    "isEntryLevel": false,
+    "jobCategory": "MARKETING",
+    "publishedAt": "2026-12-03 15:46:22"
+  },
+  {
+    "id": "woowahan-R2612002",
+    "company": "우아한형제들 (배달의민족)",
+    "title": "광고사업기획",
+    "canonicalRole": "광고사업기획",
+    "occupation": "PLANNING",
+    "industry": "IT / 이커머스 플랫폼",
+    "location": "서울 송파구 올림픽로 (잠실)",
+    "commuteMinutes": 52,
+    "salaryMinManwon": 6500,
+    "salaryMaxManwon": 9500,
+    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
+    "salaryTier": "B",
+    "minYears": 5,
+    "maxYears": 15,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "플랫폼",
+      "정규직",
+      "경력 5년+"
+    ],
+    "pros": [
+      "주 35시간 유연근무제 및 비포괄임금",
+      "대규모 커머스·배달 트래픽/운영 환경"
+    ],
+    "gaps": [
+      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
+    ],
+    "rawText": "[우아한형제들 정규직 채용]\n광고사업기획",
+    "sourceName": "우아한형제들 채용관",
+    "jobUrl": "https://career.woowahan.com/recruitment/R2612002/detail",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Woowahan ATS",
+    "isEntryLevel": false,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-03 13:28:13"
   },
   {
     "id": "woowahan-R2611006",
@@ -2336,45 +2213,6 @@
     "publishedAt": "2026-11-06 14:09:59"
   },
   {
-    "id": "woowahan-R2609053",
-    "company": "우아한형제들 (배달의민족)",
-    "title": "AI 개인화 마케팅(파트장급)",
-    "canonicalRole": "AI 개인화 마케팅(파트장급)",
-    "occupation": "MARKETING",
-    "industry": "IT / 이커머스 플랫폼",
-    "location": "서울 송파구 올림픽로 (잠실)",
-    "commuteMinutes": 52,
-    "salaryMinManwon": 6500,
-    "salaryMaxManwon": 9500,
-    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
-    "salaryTier": "B",
-    "minYears": 10,
-    "maxYears": 17,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "플랫폼",
-      "정규직",
-      "경력 10년+"
-    ],
-    "pros": [
-      "주 35시간 유연근무제 및 비포괄임금",
-      "대규모 커머스·배달 트래픽/운영 환경"
-    ],
-    "gaps": [
-      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
-    ],
-    "rawText": "[우아한형제들 정규직 채용]\nAI 개인화 마케팅(파트장급)",
-    "sourceName": "우아한형제들 채용관",
-    "jobUrl": "https://career.woowahan.com/recruitment/R2609053/detail",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Woowahan ATS",
-    "isEntryLevel": false,
-    "jobCategory": "MARKETING",
-    "publishedAt": "2026-11-06 12:02:12"
-  },
-  {
     "id": "woowahan-R2611007",
     "company": "우아한형제들 (배달의민족)",
     "title": "자율주행 로봇 테스트 엔지니어",
@@ -2529,84 +2367,6 @@
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
     "publishedAt": "2026-11-06 11:48:22"
-  },
-  {
-    "id": "woowahan-R2610020",
-    "company": "우아한형제들 (배달의민족)",
-    "title": "재무기획(Finance Excellence)",
-    "canonicalRole": "재무기획(Finance Excellence)",
-    "occupation": "FINANCE",
-    "industry": "IT / 이커머스 플랫폼",
-    "location": "서울 송파구 올림픽로 (잠실)",
-    "commuteMinutes": 52,
-    "salaryMinManwon": 6500,
-    "salaryMaxManwon": 9500,
-    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
-    "salaryTier": "B",
-    "minYears": 10,
-    "maxYears": 15,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "플랫폼",
-      "정규직",
-      "경력 10년+"
-    ],
-    "pros": [
-      "주 35시간 유연근무제 및 비포괄임금",
-      "대규모 커머스·배달 트래픽/운영 환경"
-    ],
-    "gaps": [
-      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
-    ],
-    "rawText": "[우아한형제들 정규직 채용]\n재무기획(Finance Excellence)",
-    "sourceName": "우아한형제들 채용관",
-    "jobUrl": "https://career.woowahan.com/recruitment/R2610020/detail",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Woowahan ATS",
-    "isEntryLevel": false,
-    "jobCategory": "FINANCE",
-    "publishedAt": "2026-11-06 11:45:08"
-  },
-  {
-    "id": "woowahan-R2608016",
-    "company": "우아한형제들 (배달의민족)",
-    "title": "광고상품기획",
-    "canonicalRole": "광고상품기획",
-    "occupation": "PLANNING",
-    "industry": "IT / 이커머스 플랫폼",
-    "location": "서울 송파구 올림픽로 (잠실)",
-    "commuteMinutes": 52,
-    "salaryMinManwon": 6500,
-    "salaryMaxManwon": 9500,
-    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
-    "salaryTier": "B",
-    "minYears": 7,
-    "maxYears": 20,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "플랫폼",
-      "정규직",
-      "경력 7년+"
-    ],
-    "pros": [
-      "주 35시간 유연근무제 및 비포괄임금",
-      "대규모 커머스·배달 트래픽/운영 환경"
-    ],
-    "gaps": [
-      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
-    ],
-    "rawText": "[우아한형제들 정규직 채용]\n광고상품기획",
-    "sourceName": "우아한형제들 채용관",
-    "jobUrl": "https://career.woowahan.com/recruitment/R2608016/detail",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Woowahan ATS",
-    "isEntryLevel": false,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-11-06 11:41:03"
   },
   {
     "id": "kakao-S-4801",
@@ -2804,45 +2564,6 @@
     "publishedAt": "2026-10-12"
   },
   {
-    "id": "kakao-P-14593",
-    "company": "카카오",
-    "title": "Foundation Model Research Engineer_인턴",
-    "canonicalRole": "테크",
-    "occupation": "TECH",
-    "industry": "IT / 플랫폼·핀테크",
-    "location": "판교",
-    "commuteMinutes": 38,
-    "salaryMinManwon": 2700,
-    "salaryMaxManwon": 3100,
-    "salaryDisplay": "월 220~260만 원 (인턴십)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "대기업/빅테크",
-      "인턴",
-      "신입/인턴"
-    ],
-    "pros": [
-      "카카오 공동체 대규모 서비스 및 복리후생",
-      "유연근무 및 명확한 직무 전문성"
-    ],
-    "gaps": [
-      "공고 내 지원자격 및 우대기술(Stack) 부합 여부 확인 필요"
-    ],
-    "rawText": "카카오의 자체 Foundation Model인 Kanana 시리즈의 핵심 연구개발에 참여합니다.\n지원자의 관심 분야와 역량에 따라 다음 영역 중 하나 이상의 업무를 수행하며, 실제 모델 학습과 성능 개선, 새로운 기술의 연구 및 구현 과정에 직접 참여할 수 있습니다.\n##\n1. Large Language Model (LLM) 연구개발\n- Kanana LLM의 Pre-training, Post-training(SFT, RL, KD) 연구 및 개발\n- 모델의 추론(Reasoning), 지시 이행(Instruction Following), Agentic 능력 향상을 위한 학습 및 평가\n- 학습 데이터 구축, 학습 알고리즘 개선 및 모델 성능 분석\n##\n2. Multimodal LLM 연구개발\n- 이미지, 음성, 영상 등 다양한 모달리티를 이해하고 생성하는 Kanana-v/a/o 모델 연구개발\n- Multimodal alignment, SFT, RL, KD 등 멀티모달 모델 학습 및 성능 고도화\n- Vision/Audio Encoder 및 Speech Decoder 등 멀티모달 핵심 기술 연구\n- 실시간 음성 대화(Kanana-live), 멀티모달 이해 및 생성 능력 향상을 위한 학습, 평가\n##\n3. 모델 및 서빙 최적화 연구개발\n- Quantization, Speculative Decoding, Kernel Optimization 등 모델 경량화 및 추론 속도 최적화\n- GPU 및 on-device 환경에서의 모델 추론 속도, 메모리 효율 개선\n- 대규모 AI 서비스 환경에서의 고성능, 저비용 모델 서빙 기술 연구개발\n- 컴퓨터공학, 인공지능 또는 관련 분야 전공자\n- Python 및 PyTorch 등 딥러닝 프레임워크를 활용한 개발 경험이 있으신 분\n- Machine Learning, Deep Learning 및 Transformer 아키텍처에 대한 기본적인 이해가 있으신 분\n- 새로운 AI 기술을 빠르게 학습하고, 문제를 주도적으로 해결하는 데 흥미가 있으신 분\n- 동료와 적극적으로 소통하고 협업하며 함께 성장하고자 하시는 분\n\n◆ 우대사항\n- LLM 또는 Multimodal LLM 관련 연구, 개발 프로젝트 경험이 있으신 분\n- Pre-training, SFT, RL, KD 등 모델 학습 및 성능 개선 경험이 있으신 분\n- 주요 AI 학회 논문 발표 또는 관련 연구 경험이 있으신 분\n- CUDA, Triton",
-    "sourceName": "카카오 영입 공식 포털",
-    "jobUrl": "https://careers.kakao.com/jobs/P-14593",
-    "sourceCategory": "CONGLOMERATE",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Kakao Careers API",
-    "isEntryLevel": true,
-    "jobCategory": "TECH",
-    "publishedAt": "2026-11-25"
-  },
-  {
     "id": "kakao-P-14595",
     "company": "카카오",
     "title": "Multimodal LLM Application Research Engineer_인턴",
@@ -2880,6 +2601,45 @@
     "isEntryLevel": true,
     "jobCategory": "TECH",
     "publishedAt": "2026-11-26"
+  },
+  {
+    "id": "kakao-P-14593",
+    "company": "카카오",
+    "title": "Foundation Model Research Engineer_인턴",
+    "canonicalRole": "테크",
+    "occupation": "TECH",
+    "industry": "IT / 플랫폼·핀테크",
+    "location": "판교",
+    "commuteMinutes": 38,
+    "salaryMinManwon": 2700,
+    "salaryMaxManwon": 3100,
+    "salaryDisplay": "월 220~260만 원 (인턴십)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "대기업/빅테크",
+      "인턴",
+      "신입/인턴"
+    ],
+    "pros": [
+      "카카오 공동체 대규모 서비스 및 복리후생",
+      "유연근무 및 명확한 직무 전문성"
+    ],
+    "gaps": [
+      "공고 내 지원자격 및 우대기술(Stack) 부합 여부 확인 필요"
+    ],
+    "rawText": "카카오의 자체 Foundation Model인 Kanana 시리즈의 핵심 연구개발에 참여합니다.\n지원자의 관심 분야와 역량에 따라 다음 영역 중 하나 이상의 업무를 수행하며, 실제 모델 학습과 성능 개선, 새로운 기술의 연구 및 구현 과정에 직접 참여할 수 있습니다.\n##\n1. Large Language Model (LLM) 연구개발\n- Kanana LLM의 Pre-training, Post-training(SFT, RL, KD) 연구 및 개발\n- 모델의 추론(Reasoning), 지시 이행(Instruction Following), Agentic 능력 향상을 위한 학습 및 평가\n- 학습 데이터 구축, 학습 알고리즘 개선 및 모델 성능 분석\n##\n2. Multimodal LLM 연구개발\n- 이미지, 음성, 영상 등 다양한 모달리티를 이해하고 생성하는 Kanana-v/a/o 모델 연구개발\n- Multimodal alignment, SFT, RL, KD 등 멀티모달 모델 학습 및 성능 고도화\n- Vision/Audio Encoder 및 Speech Decoder 등 멀티모달 핵심 기술 연구\n- 실시간 음성 대화(Kanana-live), 멀티모달 이해 및 생성 능력 향상을 위한 학습, 평가\n##\n3. 모델 및 서빙 최적화 연구개발\n- Quantization, Speculative Decoding, Kernel Optimization 등 모델 경량화 및 추론 속도 최적화\n- GPU 및 on-device 환경에서의 모델 추론 속도, 메모리 효율 개선\n- 대규모 AI 서비스 환경에서의 고성능, 저비용 모델 서빙 기술 연구개발\n- 컴퓨터공학, 인공지능 또는 관련 분야 전공자\n- Python 및 PyTorch 등 딥러닝 프레임워크를 활용한 개발 경험이 있으신 분\n- Machine Learning, Deep Learning 및 Transformer 아키텍처에 대한 기본적인 이해가 있으신 분\n- 새로운 AI 기술을 빠르게 학습하고, 문제를 주도적으로 해결하는 데 흥미가 있으신 분\n- 동료와 적극적으로 소통하고 협업하며 함께 성장하고자 하시는 분\n\n◆ 우대사항\n- LLM 또는 Multimodal LLM 관련 연구, 개발 프로젝트 경험이 있으신 분\n- Pre-training, SFT, RL, KD 등 모델 학습 및 성능 개선 경험이 있으신 분\n- 주요 AI 학회 논문 발표 또는 관련 연구 경험이 있으신 분\n- CUDA, Triton",
+    "sourceName": "카카오 영입 공식 포털",
+    "jobUrl": "https://careers.kakao.com/jobs/P-14593",
+    "sourceCategory": "CONGLOMERATE",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Kakao Careers API",
+    "isEntryLevel": true,
+    "jobCategory": "TECH",
+    "publishedAt": "2026-11-25"
   },
   {
     "id": "kakao-S-4789",
