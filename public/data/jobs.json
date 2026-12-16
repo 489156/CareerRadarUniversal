@@ -1,5 +1,125 @@
 [
   {
+    "id": "alio-308118",
+    "company": "국가수리과학연구소",
+    "title": "2026-07 국가수리과학연구소 박사후연구원, 체험형 청년인턴 공개채용",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "대전 (지방 본사/지사)",
+    "commuteMinutes": 75,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "비정규직 외 1",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 국가수리과학연구소\n공고명: 2026-07 국가수리과학연구소 박사후연구원, 체험형 청년인턴 공개채용\n고용형태: 비정규직 외 1\n근무지: 대전",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308118",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "alio-308121",
+    "company": "근로복지공단",
+    "title": "[동해병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "강원 (지방 본사/지사)",
+    "commuteMinutes": 75,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "청년인턴(체험형)",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 근로복지공단\n공고명: [동해병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 강원",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308121",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "alio-308125",
+    "company": "한국식품안전관리인증원",
+    "title": "2026년 IT/전산분야 신규직원 채용 공고",
+    "canonicalRole": "공공 ICT/전산관리",
+    "occupation": "TECH",
+    "industry": "공공기관 / 공기업",
+    "location": "충북 (지방 본사/지사)",
+    "commuteMinutes": 75,
+    "salaryMinManwon": 4200,
+    "salaryMaxManwon": 4800,
+    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 6,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "정규직",
+      "경력"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국식품안전관리인증원\n공고명: 2026년 IT/전산분야 신규직원 채용 공고\n고용형태: 정규직 (정규직)\n근무지: 충북",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308125",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": false,
+    "jobCategory": "TECH",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "id": "alio-308089",
     "company": "국립암센터",
     "title": "청년인턴 채용공고[261215]",
@@ -37,87 +157,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
-  },
-  {
-    "id": "alio-308041",
-    "company": "근로복지공단",
-    "title": "[인천병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "인천 (수도권)",
-    "commuteMinutes": 50,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 근로복지공단\n공고명: [인천병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 인천",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308041",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
-  },
-  {
-    "id": "alio-308038",
-    "company": "한국형사·법무정책연구원",
-    "title": "한국형사·법무정책연구원 2026년도 제14차 채용공고[청년인턴, 취업지원대상자 제한경쟁]",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "서울 (수도권)",
-    "commuteMinutes": 42,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국형사·법무정책연구원\n공고명: 한국형사·법무정책연구원 2026년도 제14차 채용공고[청년인턴, 취업지원대상자 제한경쟁]\n고용형태: 청년인턴(체험형)\n근무지: 서울",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308038",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "alio-307969",
@@ -157,7 +197,87 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "alio-308041",
+    "company": "근로복지공단",
+    "title": "[인천병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "인천 (수도권)",
+    "commuteMinutes": 50,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "청년인턴(체험형)",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 근로복지공단\n공고명: [인천병원] 2026년도 하반기 청년(체험형)인턴 일반전형 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 인천",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308041",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "alio-308038",
+    "company": "한국형사·법무정책연구원",
+    "title": "한국형사·법무정책연구원 2026년도 제14차 채용공고[청년인턴, 취업지원대상자 제한경쟁]",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "서울 (수도권)",
+    "commuteMinutes": 42,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "청년인턴(체험형)",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국형사·법무정책연구원\n공고명: 한국형사·법무정책연구원 2026년도 제14차 채용공고[청년인턴, 취업지원대상자 제한경쟁]\n고용형태: 청년인턴(체험형)\n근무지: 서울",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308038",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "alio-308074",
@@ -197,47 +317,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
-  },
-  {
-    "id": "alio-308062",
-    "company": "선박해양플랜트연구소",
-    "title": "2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "울산 외 1 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "청년인턴(체험형)",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 선박해양플랜트연구소\n공고명: 2026년 하반기 체험형 청년인턴(인턴행정원) 공개채용\n고용형태: 청년인턴(체험형)\n근무지: 울산 외 1",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308062",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5272",
@@ -276,7 +356,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5267",
@@ -315,7 +395,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5266",
@@ -354,7 +434,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5264",
@@ -393,7 +473,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5262",
@@ -432,7 +512,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5261",
@@ -472,7 +552,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5258",
@@ -511,7 +591,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5253",
@@ -550,46 +630,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
-  },
-  {
-    "id": "deloitte-5252",
-    "company": "딜로이트 안진",
-    "title": "회계감사부문 행정지원인턴",
-    "canonicalRole": "Tax & Financial Advisory",
-    "occupation": "FINANCE",
-    "industry": "전문서비스 / 회계컨설팅",
-    "location": "서울 영등포구 여의도동",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 2700,
-    "salaryMaxManwon": 3100,
-    "salaryDisplay": "월 230~250만 원 (인턴 처우)",
-    "salaryTier": "B",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "Big4 회계법인",
-      "인턴",
-      "여의도"
-    ],
-    "pros": [
-      "글로벌 빅4 회계법인 커리어",
-      "체계적인 주니어/시니어 교육 프로그램"
-    ],
-    "gaps": [
-      "논리적 사고 및 프레젠테이션 역량"
-    ],
-    "rawText": "[딜로이트 안진 인턴 채용]\n회계감사부문 행정지원인턴\n상세 직무 내용 및 우대사항은 공고 원문 참조.",
-    "sourceName": "딜로이트 공식 채용 (WiseRecruit2)",
-    "jobUrl": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5252",
-    "sourceCategory": "CONSULTING",
-    "isCompanyExclusive": true,
-    "sourceSystem": "WiseRecruit2 ATS",
-    "isEntryLevel": true,
-    "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "deloitte-5239",
@@ -628,7 +669,47 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-15"
+    "publishedAt": "2026-12-16"
+  },
+  {
+    "id": "deloitte-5237",
+    "company": "딜로이트 안진",
+    "title": "회계감사부문 AIS(계리 전문 조직) 신입 채용",
+    "canonicalRole": "Tax & Financial Advisory",
+    "occupation": "FINANCE",
+    "industry": "전문서비스 / 회계컨설팅",
+    "location": "서울 영등포구 여의도동",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 4600,
+    "salaryMaxManwon": 5300,
+    "salaryDisplay": "4,600 ~ 5,300만 원 (신입 대졸초임)",
+    "salaryTier": "B",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "Big4 회계법인",
+      "정규직",
+      "신입",
+      "여의도"
+    ],
+    "pros": [
+      "글로벌 빅4 회계법인 커리어",
+      "체계적인 주니어/시니어 교육 프로그램"
+    ],
+    "gaps": [
+      "논리적 사고 및 프레젠테이션 역량"
+    ],
+    "rawText": "[딜로이트 안진 정규직 채용]\n회계감사부문 AIS(계리 전문 조직) 신입 채용\n상세 직무 내용 및 우대사항은 공고 원문 참조.",
+    "sourceName": "딜로이트 공식 채용 (WiseRecruit2)",
+    "jobUrl": "https://join.deloitte.co.kr/WiseRecruit2/User/RecruitView.aspx?ridx=5237",
+    "sourceCategory": "CONSULTING",
+    "isCompanyExclusive": true,
+    "sourceSystem": "WiseRecruit2 ATS",
+    "isEntryLevel": true,
+    "jobCategory": "FINANCE",
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "toss-7825510003",
@@ -711,6 +792,46 @@
     "publishedAt": "2026-12-15"
   },
   {
+    "id": "toss-8236659003",
+    "company": "토스",
+    "title": "AI Engineer (Agent)",
+    "canonicalRole": "ML",
+    "occupation": "TECH",
+    "industry": "IT / 핀테크·금융",
+    "location": "서울 강남구 테헤란로 (역삼)",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 7000,
+    "salaryMaxManwon": 11000,
+    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 8,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "핀테크/유니콘",
+      "정규직",
+      "ML",
+      "경력"
+    ],
+    "pros": [
+      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
+      "비포괄임금 및 경쟁력 있는 총보상"
+    ],
+    "gaps": [
+      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
+    ],
+    "rawText": "# 합류하게 될 팀에 대해 알려드려요\n- 토스의 금융 데이터와 서비스를 이해하고, 질문에 답하고, 사용자 대신 실행까지 하는 AI 에이전트를 만드는 팀이에요. 질문을 이해해 데이터를 조회하고 답하는 대화 에이전트에서 시작해, 송금, 결제, 쇼핑 같은 다양한 토스 서비스로 연결을 넓혀가요.\n- 우리는 모델 하나가 아니라 모델을 둘러싼 시스템 전체를 다뤄요. 질문을 해석하고 프롬프트를 구성하는 일, 모델의 출력을 해석해 실제 서비스에서 액션을 안전하게 실행하는 일, 그리고 운영에서 얻은 실패와 피드백을 더 나은 프롬프트, 데이터, 모델로 되돌리는 일까지가 한 흐름이에요.\n- AI Engineer (Agent)는 이 흐름의 한가운데에서 사용자의 페인포인트를 문제로 정의하고, 멀티 에이전트 파이프라인을 처음부터 끝까지 책임져요. 인상적인 데모가 아니라 믿고 쓸 수 있는 도구로 만드는 역할이에요. 에이전트가 보이는 이상한 동작 하나를 모델, 프롬프트, 실행 구조, 추론 스택, 클라이언트 화면을 넘나들며 끝까지 추적해 원인을 짚어내요.\n\n # 합류하면 함께 할 업무예요\n1. 문제 정의와 AI 아키텍처 설계\n- 서비스 전체 흐름과 사용자 페인포인트를 이해하고, 그 문제에 맞는 AI 아키텍처를 설계해요. 모델, 프롬프트, 코드, 데이터 구조 중 어디서 풀어야 하는지 먼저 판단해요.\n\n 2. 멀티 에이전트 오케스트레이션\n- 라우팅, 검색, 생성, 툴 실행 에이전트를 나누고 이어요. 메모리, 상태 관리, 툴 연동 구조를 설계하고 운영해요. 상태는 서버가 들고 LLM 호출은 stateless 하게 두는 것처럼, 오래 운영해도 무너지지 않는 구조를 고민해요.\n\n 3. 안전한 액션 실행\n- 조회를 넘어 송금, 결제처럼 되돌리기 어려운 행동을 사용자 대신 실행해요. 실행 전 확인, 권한 검증, 재시도, 장애 복구, 멱등성 같은 안전장치를 설계하고 실제 환경에서 검증해요.\n\n 4. E2E 파이프라인과 프로덕션 배포\n- 데이터 조회부터 응답 생성, 클라이언트 화면까지 한 흐름으로 만들어요. 레이턴시, 비용, 정확도를 함께 맞추면서 프로덕션에 배포하고 운영해요. 프로토타입에서 PoC, 제품으로 넘어가는 전환을 주도해요.\n\n 5. 평가 체계 구축과 실험\n- 모듈, RAG, 메모리, 에이전트 단위로 정성, 정량 평가 체계를 설계해요. 골든셋, 홀드아웃, 회귀 세트로 배포 전 검증을 자동화해서 과적합과 사이드 이펙트를 막아요. 모델, 시스템 프롬",
+    "sourceName": "토스 공식 채용관",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=8236659003",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Toss Greenhouse ATS",
+    "isEntryLevel": false,
+    "jobCategory": "TECH",
+    "publishedAt": "2026-12-16"
+  },
+  {
     "id": "toss-7503655003",
     "company": "토스",
     "title": "AI Engineer (Brain, AIOC)",
@@ -783,46 +904,6 @@
     "rawText": "# 합류하게 될 팀에 대해 알려드려요\n- Commerce AI Team은 AI로 상품 정보를 이해하고 연결해, 토스쇼핑에서 고객이 원하는 상품을 발견하고 선택할 수 있도록 돕는 팀이에요.\n- 상품의 카테고리와 브랜드를 파악하고, 같은 상품을 연결하고, 구매에 필요한 속성과 옵션을 구조화해요. 이렇게 만든 상품 데이터는 추천과 검색, 상품 탐색, 콘텐츠, 운영 자동화의 기반이 돼요.\n- 다양하고 불완전한 상품 정보에서 신뢰할 수 있는 데이터를 만드는 문제를 풀어요. 모델의 정확도를 높이는 것부터 상품 정보를 표현하는 구조와 오류를 발견하는 방식까지 함께 설계해요.\n- 문제에 가장 적합한 해법을 선택해요. LLM과 멀티모달 모델로 새로운 가능성을 검증하고, 전통적인 머신러닝과 룰 기반 시스템을 조합해 실제 운영 환경에서 안정적이고 효율적으로 작동하는 시스템을 만들어요.\n\n # 합류하면 함께 할 업무예요\n- 상품을 이해하고 연결해 추천과 검색의 기반을 만들어요. 텍스트와 이미지에서 카테고리, 브랜드, 구매옵션과 상품의 다양한 속성을 추출하고, 동일 상품을 식별해 연결해요. 추천, 검색 팀과 협업해 상품의 의미와 특성을 담은 피처와 임베딩을 설계해요.\n- 상품 데이터의 품질과 운영 효율을 높여요. 상품 검수와 오류 탐지를 자동화하고, 사람의 검수 결과가 시스템 개선으로 이어지는 구조를 설계해요. LLM, 경량 모델, 룰을 적절히 조합해 정확도와 처리 속도, 비용을 함께 개선해요.\n- 상품 탐색과 선택을 돕는 AI 활용을 확장해요. 상품명과 콘텐츠 타이틀 생성, 리뷰 요약 등을 통해 고객에게 유용한 정보를 제공해요. 검색 품질 운영 조직과 협업해 검색 사전과 관련도 평가용 골든셋에 활용할 후보 데이터를 생성해요.\n- 문제 정의부터 서비스 적용과 개선까지 주도해요. 커머스의 다양한 팀과 성공 지표를 정하고, 실험과 정량 평가로 효과를 검증해요. 운영 데이터를 바탕으로 개선을 반복하며 새로운 AI 적용 기회를 발굴해요.\n\n # 이런 분과 함께하고 싶어요\n- AI/ML 기술로 실제 문제를 해결해 본 경험이 필요해요. LLM이나 멀티모달 모델을 활용해 분류, 정보 추출, 엔티티 매칭 등의 문제를 다루고, PyTorch나 Hugging Face Transformers 등으로 모델을 개발하거나 추론과 평가 파이프라인을 구축해 본 분을 찾고 있어요.\n- 문제와 운영 환경에 맞는 기술을 선택할 수 있는 분을 찾고 있어요. 프롬프트 설",
     "sourceName": "토스 공식 채용관",
     "jobUrl": "https://toss.im/career/job-detail?job_id=6545457003",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Toss Greenhouse ATS",
-    "isEntryLevel": false,
-    "jobCategory": "TECH",
-    "publishedAt": "2026-12-15"
-  },
-  {
-    "id": "toss-7758217003",
-    "company": "토스",
-    "title": "AI Engineer (Model)",
-    "canonicalRole": "ML",
-    "occupation": "TECH",
-    "industry": "IT / 핀테크·금융",
-    "location": "서울 강남구 테헤란로 (역삼)",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 7000,
-    "salaryMaxManwon": 11000,
-    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
-    "salaryTier": "A",
-    "minYears": 2,
-    "maxYears": 8,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "핀테크/유니콘",
-      "정규직",
-      "ML",
-      "경력"
-    ],
-    "pros": [
-      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
-      "비포괄임금 및 경쟁력 있는 총보상"
-    ],
-    "gaps": [
-      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
-    ],
-    "rawText": "# 합류하게 될 팀에 대해 알려드려요\n- Applied AI Team은 토스 구성원이 AI로 더 잘 일할 수 있도록 만드는 팀이에요. AI를 단순히 가져다 쓰는 것을 넘어, 현업의 문제 안으로 직접 들어가 AI 기반 제품과 워크플로우를 처음부터 끝까지 설계하고 운영해요.\n- 그중 모델 파트는 토스가 외부 상용 LLM에 의존하던 고비용 유스케이스를 직접 학습한 모델로 내재화하는 일을 해요.\n- 단기적으로는 고비용 LLM 사용 케이스를 내재화 모델로 대체해 나가고, 장기적으로는 Open weights LLM을 기반으로 한국어와 토스 도메인 역량을 강화하며, 사내 데이터와 피드백을 지속적으로 반영하는 continual learning 체계를 구축하는 것을 목표로 해요.\n- AI Engineer (Model)은 데이터 구축부터 모델 학습, 평가 체계까지 모델을 만드는 전 과정을 책임지며, 토스가 자체 모델 역량을 갖추는 데 핵심적인 역할을 하게 돼요.\n- **토스 데이터 조직에 대해 더 알아보고 싶다면?** [→ *토스 Data Division 위키*]( https://recruit-data-division.oopy.io/ )\n\n # 합류하면 함께 할 업무에요\n- **데이터 구축**\n- 토스의 실제 서비스 데이터를 LLM이 학습할 수 있는 고품질 데이터셋으로 구축해요.\n- 실험 기반으로 데이터를 정제하고, 최적의 데이터 분포를 탐색하며, 이를 안정적으로 재현하는 데이터 파이프라인을 구축해요\n- **모델 학습**\n- Post-training, continual learning을 위한 최적의 학습 파이프라인을 탐색해요\n- 케이스별 요구 성능·latency·비용 제약을 만족하는 학습 전략을 탐색하여 주어진 문제를 해결해요.\n- **평가 benchmark 구축**\n- 토스 서비스에서의 실제 성능과 범용 성능을 종합적으로 평가하는 benchmark를 구축해요.\n- 평가 결과 분석을 통해 새로운 데이터와 학습 방식에 대한 인사이트를 도출해요\n\n # 이런 분과 함께하고 싶어요\n- LLM/VLM 모델을 직접 학습해 실제 문제를 개선해 본 경험이 필요해요. 데이터 생성-학습-평가로 이어지는 사이클을 돌려보신 분을 찾아요.\n- 실험을 설계하고 결과를 정량적으로 분석하는 데 능숙한 분이 필요해요. 가설을 스스로 정의하고, 반복 실험으로 모델을 개선해 오신 분\n- 모델링 사이클을 빠르게 돌리기 위해 학습 파이프라인을 최적화해 본 경험이 필",
-    "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=7758217003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
@@ -1431,46 +1512,6 @@
     "publishedAt": "2026-12-15"
   },
   {
-    "id": "toss-6228682003",
-    "company": "토스뱅크",
-    "title": "Compensation Manager (Operations)",
-    "canonicalRole": "Compensation & Benefit",
-    "occupation": "HR",
-    "industry": "IT / 핀테크·금융",
-    "location": "서울 강남구 테헤란로 (역삼)",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 7000,
-    "salaryMaxManwon": 11000,
-    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
-    "salaryTier": "A",
-    "minYears": 1,
-    "maxYears": 10,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "핀테크/유니콘",
-      "정규직",
-      "Compensation & Benefit",
-      "경력"
-    ],
-    "pros": [
-      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
-      "비포괄임금 및 경쟁력 있는 총보상"
-    ],
-    "gaps": [
-      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
-    ],
-    "rawText": "# 합류하게 될 팀에 대해 알려드려요\n- 토스뱅크의 Compensation Manager는 Total Rewards Team에 속하게 돼요.\n- Compensation Manager 포지션은 토스뱅크 내 다양한 팀원분들과 소통하고, HRBP를 비롯한 Recruiting, ER, Culture/Community 등 People &amp; Culture Division의 각 HR 기능 담당자들과 활발히 협업해요.\n- People &amp; Culture Division은 금융과 비금융, 스타트업과 글로벌 기업 등 다양한 조직의 HR을 경험한 팀원들로 구성되어 있어요.\n\n # 합류하면 함께할 업무예요 \n- 토스뱅크의 Payroll 업무(원천세, 연말정산, 퇴직금, 4대보험, 근태관리 등)를 정확하게 운영하고, 더 나은 방식이 없을지 계속 고민해요.\n- 주식 보상 제도(스톡옵션 등) 운영에 참여하면서 더 넓은 영역으로 역할을 확장해 가요.\n- 보상 관련 행정·대관 업무 등 인사 Operation의 기본기를 탄탄하게 다져요.\n\n # 이런 분과 함께하고 싶어요 \n- 총 2~5년의 HR 경력이 있고, 그 중 최소 1년 이상 Payroll 을 직접 운영해 본 경험이 필요해요.\n- 숫자와 규정을 꼼꼼하게 다루면서도 새로운 방식으로 사고하고 근본적인 질문을 던질 줄 아는 분을 찾고 있어요.\n- 아직 해보지 않은 일이라도 일단 부딪혀보고, 빠르게 배워서 내 것으로 만드는 분이면 잘 맞아요.\n- 필요한 정보를 스스로 찾아 정리하고, 짧은 커뮤니케이션으로도 명확하게 소통하는 분이면 좋아요.\n\n # 이력서는 이렇게 작성하시는 걸 추천해요 \n- 작은 일이라도 직접 무언가를 개선했거나 선제적으로 움직였던 경험을 구체적인 사례로 적어주세요.\n- 관성적으로 업무하던 것들에 대해 의문을 제기하거나, 새로운 의견을 제시했던 경험이 있다면 꼭 적어주세요. 제안이 수용되지 않은 경험이어도 좋습니다. \n- 경력이나 연차보다 지난 1~2년 동안 얼마나 성장했는지가 더 궁금해요.\n\n # 꼭 확인해주세요 \n- 이력서 및 제출 서류에 허위 사실이 발견되거나 근무 이력 중 징계사항이 확인될 경우, 채용이 취소될 수 있어요.\n- 토스뱅크 내부규정상 결격사유 해당자 또는 금융기관 인력 채용 상 결격사유 해당자는 채용이 취소될 수 있어요.\n- 장애인 및 국가보훈대상자는 지원 시 관련법에 따라 우대하고 있어요.\n\n # 토스뱅크로의 합류 여정 \n- 서류접수 &gt; 직",
-    "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=6228682003",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Toss Greenhouse ATS",
-    "isEntryLevel": false,
-    "jobCategory": "HR",
-    "publishedAt": "2026-12-15"
-  },
-  {
     "id": "toss-4903045003",
     "company": "토스",
     "title": "Compensation Manager (Payroll)",
@@ -1631,6 +1672,46 @@
     "publishedAt": "2026-12-15"
   },
   {
+    "id": "toss-5126846003",
+    "company": "토스",
+    "title": "HRBP",
+    "canonicalRole": "HR",
+    "occupation": "HR",
+    "industry": "IT / 핀테크·금융",
+    "location": "서울 강남구 테헤란로 (역삼)",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 7000,
+    "salaryMaxManwon": 11000,
+    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 8,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "핀테크/유니콘",
+      "정규직",
+      "HR",
+      "경력"
+    ],
+    "pros": [
+      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
+      "비포괄임금 및 경쟁력 있는 총보상"
+    ],
+    "gaps": [
+      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
+    ],
+    "rawText": "토스의 HRBP는 이렇게 일해요 \n\n \n 토스의 HRBP는 담당 조직의 CHRO로서 높은 자율성과 책임을 가지고 HR 전략을 설계하고 실행해요.\n\n CEO, Head를 포함한 리더십 그룹과 긴밀하게 커뮤니케이션하며, 전략적 비즈니스 파트너로서 조직의 문제를 발견하고 해결해요. 이 과정에서 HRBP 동료들과 긴밀하게 협력하며 필요한 의사결정을 함께 이끌어가요.\n\n 입사부터 퇴직까지 HR 전체 Cycle에 대한 DRI를 가지고, 담당 조직뿐 아니라 토스 커뮤니티 전체의 성장과 성공을 견인해요.\n\n 담당하는 비즈니스와 조직의 상황에 맞는 HR 아젠다를 직접 발굴하고 해결하며 토스의 제품·서비스와 비즈니스가 국내·외에서 빠르게 성장할 수 있도록 지원해요.\n\n \n \n\n 합류하게 될 팀에 대해 알려드려요 \n\n \n 토스 HRBP 포지션은 People Tribe에 속해 있으며, 담당 조직의 구성원들, 동료 HRBP, CoE 조직 등 다양한 이해관계자와 긴밀하게 협업해요.\n\n 8~17년 차 경력의 멤버들로 구성되어 있으며, 외국계, 대기업, 스타트업 등 다양한 백그라운드와 경험을 가진 동료들로 구성되어 있어요.\n\n 각자의 역할을 수행하는 데 그치지 않고, 서로의 경험과 지혜를 모아 더 나은 해답을 만들어가요. 동료의 고민을 함께 고민하고, 서로의 성과를 함께 기뻐하는 문화 속에서 일하며 성장하고 있어요.\n\n 빠르게 변화하고 확장하는 비즈니스와 함께 토스팀의 Next Stage를 만들어갈 HRBP 동료를 기다리고 있어요.\n\n \n \n\n 합류하면 함께 할 업무예요 \n\n \n CoE와 협업하여 토스 및 각 계열사의 HR 제도/전략을 기획하고, 지속적으로 개선/운영해요.\n\n 담당 조직의 Business Partner로서 리더십 그룹과 주기적인 Discussion을 통해 Insight를 도출하고 최적의 솔루션을 이끌어내요.\n\n 담당 조직 및 비즈니스에 대한 깊이 있는 이해를 바탕으로, 인력계획/경력개발/성과관리/보상/리더십 코칭 등 HR Cycle 전반에 DRI를 가지고 주도적으로 실행해요.\n\n 비즈니스 목표 달성에 최적화된 환경을 만들기 위해 적합한 인재가 적재적소에서 성과를 낼 수 있도록 상시적으로 조직 구조를 Redesign 하고 구성원들을 효과적으로 배치해요.\n\n Global 조직을 담당하는 경우, 제품·서비스의 해외 런칭과 해외 법인 설립을 지원하고, 현지 리더십과 협업하며 각 국가와 비즈니스의 특성을 반영한 HR 제도를 설계해요",
+    "sourceName": "토스 공식 채용관",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=5126846003",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Toss Greenhouse ATS",
+    "isEntryLevel": false,
+    "jobCategory": "HR",
+    "publishedAt": "2026-12-15"
+  },
+  {
     "id": "daangn-7507320003",
     "company": "당근 (당근마켓)",
     "title": "Data Analytics Engineer - 데이터 가치화",
@@ -1667,7 +1748,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "daangn-6645636003",
@@ -1706,7 +1787,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-12-08"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "daangn-5004587003",
@@ -1745,7 +1826,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "daangn-6682245003",
@@ -1784,7 +1865,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-12-08"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "daangn-6043519003",
@@ -1823,7 +1904,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "daangn-5811688003",
@@ -1862,7 +1943,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-04"
+    "publishedAt": "2026-12-16"
   },
   {
     "id": "woowahan-R2606016",
