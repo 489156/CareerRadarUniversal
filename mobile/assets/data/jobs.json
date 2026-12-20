@@ -37,7 +37,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "alio-308206",
@@ -77,7 +77,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "alio-308147",
@@ -117,7 +117,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "alio-308092",
@@ -157,7 +157,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "alio-308121",
@@ -197,7 +197,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "alio-308118",
@@ -237,47 +237,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
-  },
-  {
-    "id": "alio-308139",
-    "company": "한국해양수산개발원",
-    "title": "2027년 한국해양수산개발원 제1차 정규직 행정직 채용 공고",
-    "canonicalRole": "공공 ICT/전산관리",
-    "occupation": "TECH",
-    "industry": "공공기관 / 공기업",
-    "location": "부산 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 4200,
-    "salaryMaxManwon": 4800,
-    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
-    "salaryTier": "A",
-    "minYears": 2,
-    "maxYears": 6,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "정규직",
-      "경력"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국해양수산개발원\n공고명: 2027년 한국해양수산개발원 제1차 정규직 행정직 채용 공고\n고용형태: 정규직 (정규직)\n근무지: 부산",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308139",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": false,
-    "jobCategory": "TECH",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5273",
@@ -316,7 +276,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5272",
@@ -355,7 +315,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5267",
@@ -394,7 +354,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5266",
@@ -433,7 +393,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5264",
@@ -472,7 +432,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5262",
@@ -511,7 +471,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5261",
@@ -551,7 +511,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5258",
@@ -590,7 +550,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5239",
@@ -629,7 +589,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "deloitte-5234",
@@ -668,7 +628,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-19"
+    "publishedAt": "2026-12-20"
   },
   {
     "id": "toss-7825510003",
