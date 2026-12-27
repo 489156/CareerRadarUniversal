@@ -37,7 +37,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "alio-308348",
@@ -77,7 +77,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "alio-308247",
@@ -117,7 +117,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "alio-308334",
@@ -157,7 +157,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "alio-308272",
@@ -197,7 +197,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "alio-308300",
@@ -237,7 +237,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5277",
@@ -276,7 +276,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5276",
@@ -315,7 +315,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5275",
@@ -354,7 +354,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5273",
@@ -393,7 +393,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5272",
@@ -432,7 +432,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5267",
@@ -471,7 +471,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5264",
@@ -510,7 +510,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5258",
@@ -549,7 +549,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5239",
@@ -588,7 +588,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "deloitte-5234",
@@ -627,7 +627,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-26"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "toss-7825510003",
@@ -990,10 +990,10 @@
     "publishedAt": "2026-12-15"
   },
   {
-    "id": "toss-5511044003",
-    "company": "토스뱅크",
-    "title": "AML Manager (KYC 기획 및 운영)",
-    "canonicalRole": "AML",
+    "id": "toss-5340733003",
+    "company": "토스인슈어런스",
+    "title": "Commission Manager",
+    "canonicalRole": "Insurance",
     "occupation": "FINANCE",
     "industry": "IT / 핀테크·금융",
     "location": "서울 강남구 테헤란로 (역삼)",
@@ -1002,14 +1002,14 @@
     "salaryMaxManwon": 11000,
     "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
     "salaryTier": "A",
-    "minYears": 5,
-    "maxYears": 10,
+    "minYears": 2,
+    "maxYears": 8,
     "hasFixedOT": false,
     "fixedOTHours": 0,
     "tags": [
       "핀테크/유니콘",
       "정규직",
-      "AML",
+      "Insurance",
       "경력"
     ],
     "pros": [
@@ -1019,9 +1019,9 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "합류하게 될 팀에 대해 알려드려요 \n\n \n 토스뱅크의 AML Manager는 Legal &amp; Compliance Division 내 AML Team에 소속되어 자금세탁방지 관련 업무를 수행하고 있어요.\n\n AML Manager는 토스뱅크가 자금세탁방지 의무를 충실히 이행하면서 다른 곳에 없는 토스뱅크만의 상품과 서비스를 고객에게 제공할 수 있도록 다양한 상품/개발/디자인 팀들과 협업해요. 치열하게 논의하며 모두 같은 목표로 달려가고 있기에 서로의 전문성을 존중하고, 도움 받고 있어요.\n\n 토스뱅크의 자금세탁방지 업무는 고객확인/모니터링/내부통제로 나눠져 있지만, R&amp;R에 얽매이지 않고 상황에 따라 유기적으로 협력해요.\n\n 팀 동료들은 다양한 금융기관에서 자금세탁방지 업무를 5년 이상 전담하신 분들이 많지만, 급변하는 금융 시장 상황이나 항상 국내 규제 환경보다 앞서나가는 자금세탁범죄에 토스답게 대응하기 위해 AML Compliance 경력자 이외에 다양한 분야의 경력자분들도 모시고 있어요.\n\n AML Manager가 토스뱅크 사업 확장에 따른 다양한 자금세탁방지 정책 결정, 안정적 운영 및 자금세탁 위험이 큰 거래 검토에 역량을 집중할 수 있도록, 반복적이고 단순한 절차는 자동화하려고 노력하고 있어요.\n\n \n 합류하면 함께할 업무예요 \n\n \n 자금세탁방지 고객확인의무 이행 전반에 대한 정책을 기획 및 운영해요.\n\n 고객위험평가 모형을 기획하고 관리해요.\n\n 고객확인 이행 적정성을 지속적으로 모니터링해요.\n\n 감독기관 요청 자료 제출 및 내/외부 감사 대응을 주관해요.\n\n 고객확인의무 이행과 관련된 전산 개발 요건을 정의하고 테스트를 진행해요.\n\n 고객확인의무 운영을 담당하는 유관부서의 업무를 지원해요.\n\n \n 이런 분과 함께하고 싶어요 \n\n \n 금융권에서 자금세탁방지 전담업무를 5년 이상 경험하신 분이 필요해요.\n\n 국내 자금세탁방지 규정 및 비대면 채널에 대한 이해를 바탕으로 한 실무 문제 해결 능력이 필요해요.\n\n 다양한 유관부서와의 협업을 위해 우수한 커뮤니케이션 스킬이 필요해요.\n\n 개인 고객확인 정책 기획 및 운영 경험, 법인 고객확인 심사 경험이 필요해요.\n\n 기본적인 데이터 추출 및 데이터에 기반한 의사 결정 능력이 필요해요.\n\n 해외송금 관련 고객확인, 금융제재 스크리닝 정책 기획 및 운영 경험이 있으면 좋아요.\n\n AML 영역에서의 다양한 위험평가 기획 및 수행 경험이 있으면 좋아요",
+    "rawText": "[토스인슈어런스] Commission Manager (Insurance)",
     "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=5511044003",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=5340733003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
@@ -1150,46 +1150,6 @@
     "publishedAt": "2026-12-17"
   },
   {
-    "id": "toss-7701589003",
-    "company": "토스뱅크",
-    "title": "Communications Manager",
-    "canonicalRole": "PR",
-    "occupation": "MARKETING",
-    "industry": "IT / 핀테크·금융",
-    "location": "서울 강남구 테헤란로 (역삼)",
-    "commuteMinutes": 48,
-    "salaryMinManwon": 7000,
-    "salaryMaxManwon": 11000,
-    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
-    "salaryTier": "A",
-    "minYears": 7,
-    "maxYears": 12,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "핀테크/유니콘",
-      "정규직",
-      "PR",
-      "경력"
-    ],
-    "pros": [
-      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
-      "비포괄임금 및 경쟁력 있는 총보상"
-    ],
-    "gaps": [
-      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
-    ],
-    "rawText": "합류하게 될 팀에 대해 알려드려요\n\n \n 토스뱅크의 Communications Manager는 미디어를 비롯한 대외 주요 기관 및 이해관계자와의 커뮤니케이션 전략을 수립하고 실행하는 Communications팀에 속해 있어요.\n\n 토스뱅크의 다양한 팀과 협업하며 대응 체계를 구축하고 있어요.\n\n 제품을 만드는 Squad는 물론, 대외 정책을 담당하는 Public Affairs팀, 토스뱅크의 전략을 고민하는 Strategy Division 등 여러 부서와 수시로 소통하며, 각종 이슈에 유기적으로 대응하고 있어요.\n\n 10년차 이상의 경력을 가진 분들로 구성되어 있고, 금융권·언론사 등 다양한 배경의 커뮤니케이션 및 PR 전문가들이 함께하고 있어요.\n\n \n 합류하면 함께할 업무예요\n\n \n 금융 정책·규제 환경과 여론 흐름을 분석해 토스뱅크에 유리한 내러티브를 설계하고, 대내외 커뮤니케이션 전략 및 메시지 가이드라인을 수립해요.\n\n 보도자료, 경영진 메시지, 위기 대응 입장문, 발표 덱 등 다양한 형식의 대외 콘텐츠를 직접 기획하고 완성해요.\n\n 경쟁사와 차별화되는 포맷과 메시지로 기자간담회 등 프레스행사를 기획하고 실행해요.\n\n 주요 매체 및 기자들과 신뢰 기반의 미디어 릴레이션을 주도하고, 위기 상황 발생 시 커뮤니케이션 전략 수립과 실행을 리드해요.\n\n \n 이런 분과 함께하고 싶어요\n\n \n 언론 또는 커뮤니케이션/PR 분야 7년 이상 경력자로, 금융·핀테크에 대한 이해도와 주요 매체 기자들과의 실질적인 네트워크를 보유한 분이 필요해요.\n\n 보도자료부터 발표 덱까지 형식을 가리지 않고 단독으로 완성하고, 차별화된 포맷의 프레스행사를 기획·실행한 경험이 있는 분이 필요해요.\n\n 정책·여론 환경을 읽고 선제적으로 의제를 설계하는 전략적 커뮤니케이션 역량을 갖춘 분이 필요해요.\n\n AI를 업무에 실질적으로 통합하고, 팀의 일하는 방식을 혁신할 의지와 실행력이 있는 분이 필요해요.\n\n 높은 실무 역량을 바탕으로 팀의 리더로 성장하겠다는 열정과 포텐셜을 가진 분이 필요해요.\n\n 팀을 이끌어본 경험이 있는 분이라면 더욱 환영해요.\n\n \n 이력서는 이렇게 작성하시는 걸 추천해요\n\n \n PR 및 리스크 관리 경험에 대한 구체적이고 사실적인 경험을 적어주세요. 실제 미디어에 노출됐던 사례와 이를 해결하기 위해 본인이 주도적으로 했던 노력을 보여주시면 좋아요.\n\n 자신이 하는 일에 대한 열의와 전문성을 보여주세요. 다른 사람들이 ",
-    "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=7701589003",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Toss Greenhouse ATS",
-    "isEntryLevel": false,
-    "jobCategory": "MARKETING",
-    "publishedAt": "2026-12-17"
-  },
-  {
     "id": "toss-5002034003",
     "company": "토스",
     "title": "Communications Manager (Global)",
@@ -1228,6 +1188,46 @@
     "isEntryLevel": false,
     "jobCategory": "MARKETING",
     "publishedAt": "2026-12-17"
+  },
+  {
+    "id": "toss-7788122003",
+    "company": "토스",
+    "title": "Content Producer",
+    "canonicalRole": "Contents",
+    "occupation": "MARKETING",
+    "industry": "IT / 핀테크·금융",
+    "location": "서울 강남구 테헤란로 (역삼)",
+    "commuteMinutes": 48,
+    "salaryMinManwon": 7000,
+    "salaryMaxManwon": 11000,
+    "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 8,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "핀테크/유니콘",
+      "정규직",
+      "Contents",
+      "경력"
+    ],
+    "pros": [
+      "토스 커뮤니티 수평 문화와 빠른 제품 의사결정",
+      "비포괄임금 및 경쟁력 있는 총보상"
+    ],
+    "gaps": [
+      "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
+    ],
+    "rawText": "합류하게 될 팀에 대해 알려드려요 \n\n \n 머니그라피는 '취향·문화·경제'를 키워드로 토스가 유튜브, 인스타그램에서 전개하는 브랜드 미디어예요.\n\n 지금 머니그라피는 '채널'을 넘어 '미디어 브랜드'로 도약하는 변곡점에 있어요. 콘텐츠를 넘어 오프라인 이벤트, 브랜드 협업으로 영역을 넓혀가는 중이고, 이 다음 챕터를 함께 그릴 분을 찾고 있어요.\n\n 머니그라피가 속한 Brand Tribe는 토스의 브랜딩을 총괄하는 조직으로, Content Producer·Brand Manager·Visual Designer가 프로젝트별 목적 조직을 이뤄 콘텐츠·영상·캠페인을 실행해요.\n\n Content Producer 직군은 뉴미디어와 인하우스 브랜드 전략을 직접 실행해 온, 제작 중심의 팀원들로 구성돼 있어요. 영상 콘텐츠로 '서비스'를 넘어 '브랜드의 팬덤'을 만드는 것을 목표로 해요.\n\n \n \n\n 합류하면 함께 할 업무예요 \n\n \n 머니그라피가 다루는 취향·문화·경제를 키워드로 한 새로운 오리지널 시리즈를 기획하고 제작·확산해요.\n\n 머니그라피를 채널 너머 미디어 브랜드로 키우는 전략과 방향성을 함께 설계하고 실행해요.\n\n 머니그라피의 콘텐츠·브랜드를 기반으로 브랜드 협업, 오프라인 이벤트 등 새로운 커뮤니케이션과 IP 기회를 발굴하고 실행해요.\n\n 토스 커뮤니티 내의 영상 기반 커뮤니케이션·콘텐츠 업무를 함께 해요.\n\n \n \n\n 이런 분과 함께하고 싶어요 \n\n \n 영상 콘텐츠 기획부터 촬영, 편집까지 제작 전 과정을 주도할 수 있는 역량과 안목을 가진 3~5년차 PD.\n\n 실질적 콘텐츠 제작 경험을 통해 자신만의 확실한 성공 방정식을 구축하신 분이 필요해요.\n\n 자신만의 취향과 색깔이 뚜렷하며, 특정 분야를 깊게 좋아해 본 마음과 이를 잘 읽어낼 수 있는 시야를 갖추고 계신 분과 함께 하고 싶어요.\n\n 다양한 팀과 매끄럽게 협업하며, 함께 일하는 동료의 크리에이티브 기준을 끌어올릴 수 있는 분을 찾고 있어요.\n\n 다양한 문화, 경제, 사회 영역에 대한 호기심과 애정이 깊고, 콘텐츠로 특정 타겟의 팬덤을 만들어 본 분이면 좋아요.\n\n 유튜브 영상 외에 인스타그램 콘텐츠, 오프라인 이벤트, IP 사업 등에 기여한 경험이 있다면 더 좋아요.\n\n \n \n\n 꼭 확인해주세요 \n\n \n 포트폴리오를 필수로 확인하고 있어요. 주도적으로 기획, 촬영, 편집까지 진행한 영상 프로젝트 및 채널 운영 경력을 담은 포트폴리오를 제출해주세요.\n\n",
+    "sourceName": "토스 공식 채용관",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=7788122003",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Toss Greenhouse ATS",
+    "isEntryLevel": false,
+    "jobCategory": "MARKETING",
+    "publishedAt": "2026-12-15"
   },
   {
     "id": "toss-6062377003",
@@ -1590,9 +1590,9 @@
     "publishedAt": "2026-12-17"
   },
   {
-    "id": "toss-5548248003",
-    "company": "토스뱅크",
-    "title": "HRBP",
+    "id": "toss-7981484003",
+    "company": "토스씨엑스",
+    "title": "HR Operations Manager (BPO 사업 HR 체계·운영 담당)",
     "canonicalRole": "HR",
     "occupation": "HR",
     "industry": "IT / 핀테크·금융",
@@ -1602,8 +1602,8 @@
     "salaryMaxManwon": 11000,
     "salaryDisplay": "7,000 ~ 11,000만 원 (직전 보상 + 사이닝/스톡 협의)",
     "salaryTier": "A",
-    "minYears": 3,
-    "maxYears": 10,
+    "minYears": 2,
+    "maxYears": 8,
     "hasFixedOT": false,
     "fixedOTHours": 0,
     "tags": [
@@ -1619,9 +1619,9 @@
     "gaps": [
       "직무별 실무 과제 및 문화적합성(Culture Fit) 인터뷰 준비 필요"
     ],
-    "rawText": "토스뱅크의 HRBP는 이렇게 일해요\n\n \n 토스뱅크 HRBP는 담당 조직의 CHRO로서 큰 역할과 책임을 갖고 있어요.\n\n CEO, Head를 포함한 리더십 그룹과 긴밀하게 커뮤니케이션하며, 수평적 구조 안에서 굉장히 유연하게 일하고 있어요.\n\n 전략적 비즈니스 파트너로서 입사부터 퇴직까지 HR 전체 Cycle의 모든 DRI를 가지고 담당 조직, 나아가 토스 커뮤니티 전체의 성장과 성공을 견인해요.\n\n \n 합류하게 될 팀에 대해 알려드려요\n\n \n 토스뱅크의 HRBP 포지션은 People &amp; Culture Division에 속해있어요.\n\n 주로 본인이 담당하는 조직의 리더십, 소속 팀의 동료 HRBP, RBP 들과 협업하며 HR 전문성을 바탕으로 Business Partnering을 해요.\n\n 5~17년 차 경력의 멤버들로 구성되어 있으며 외국계, 대기업, 스타트업 등 다양한 백그라운드를 갖고 있어요.\n\n \n 합류하면 함께 할 업무예요\n\n \n HRBP로서 토스뱅크의 지속가능한 혁신을 뒷받침할 수 있는 HR 전략을 수립하고, 관련 제도를 지속적으로 기획/개발/운영/개선해요.\n\n 사업과 현업에 대한 깊이 있는 이해를 바탕으로 동료 HRBP 들과 함께 전사 차원의 제도적 변화와 임팩트를 만들어 내기 위해 끊임없이 아이데이션하고 전략을 제안해요.\n\n Business Partner로서 조직의 성공을 견인하기 위해 리더십 그룹과 주기적인 Discussion을 통해 최적의 솔루션을 도출해요.\n\n 담당 조직의 인력계획/조직 및 직무설계/경력개발/보상/리더십 코칭 등 HR Cycle 전반에 대한 DRI를 가지고 주도적으로 실행해요.\n\n 시장에서 가장 경쟁력 있는 토스뱅크의 제품/상품을 만들 수 있는 에자일한 조직과 일하는 방식을 설계하고 개발해요.\n\n 토스뱅크의 신사업 기획 및 인큐베이팅 단계부터 함께 참여해서 조직과 필요 인력을 정의하고 셋업해요.\n\n \n 이런 분과 함께하고 싶어요\n\n \n HRM(인사, 진단, 평가, 노무 등)에 최소 3년 이상의 경력이 있으시거나, 그에 준하는 경험을 보유하셔야 해요.\n\n 조직의 다양한 상황적 맥락에 대한 이해와 데이터를 기반으로 한 논리적 설득 및 유연한 커뮤니케이션 스킬 탁월하신 분을 찾아요.\n\n 빠르게 변화하는 환경에 적응력과 추진력을 갖추신 분이어야 해요.\n\n 대기업과 스타트업 HRM을 모두 경험하셨거나, 금융업 경험이 있다면 좋아요.\n\n 성장하는 조직에 맞춤형 전략을 제안하고 ",
+    "rawText": "합류하게 될 팀에 대해 알려드려요 \n\n \n\n \n 토스씨엑스는 '토스'를 운영하는 비바리퍼블리카의 금융 상담 전문 계열사로 500명 이상의 동료가 함께하고 있어요.\n\n 토스씨엑스의 People&amp;Culture Team 소속으로, 팀 내 각 기능 담당자(교육, 채용, 문화 등) 및 동료 HR Operations Manager와 함께 협업해요.\n\n 토스씨엑스의 HR Operations Manager는 담당 조직의 HR 전반(조직체계, 인력운영, 제도, 현장 이슈 대응)을 책임지는 역할이에요.\n\n HR Operations Manager는 3~8년의 연차와 경력을 지닌 멤버들로 구성되어 있으며, 다양한 조직 형태에서 쌓아온 HR 백그라운드를 갖고 있어요.\n\n 이 포지션은 BPO 신규 고객사 계약 건을 담당하며, P&amp;C 팀 리더·동료 HROM·RBP·HRC 등과 함께 BPO 비즈니스의 HR 기반을 구축하고 토스 커뮤니티 특성에 맞게 운영해요.\n\n BPO Sales Team(Business Development Team)은 사업 협업 파트너이고, 주요 의사결정은 P&amp;C Team 리더·법인 리더와 진행해요. 중장기 사업 확장 계획에 따라 역할과 조직도 함께 성장해요.\n\n \n \n\n \n\n 합류하면 함께할 업무예요 \n\n \n\n \n BPO 사업 전용 인사 제도와 운영 체계를 기존 HR 리더·실무진과 함께 설계하고, 토스 커뮤니티 특성에 맞게 정립해요.\n\n BPO Sales Team 파이프라인의 HR 카운터파트로서, 계약 규모·시점에 맞는 인력 구조(규모·구성·직군)를 미리 설계해요.\n\n 계약 단가 수준에 맞춰 인건비·복리후생 등 세부 보상 구조를 주도적으로 설계하고, 이를 바탕으로 Recruiting Business Partner와 채용 전략(방식·기간·우선순위)을 수립해요.\n\n 계약 체결 후에는 투입 인력의 온보딩 전략을 설계하고 안정화될 때까지 배치·근태·이슈 대응 등 인사 운영을 직접 챙기며, 이후에도 각 센터장과 상시 협업하는 조직운영 파트너 역할을 지속해요.\n\n 계약 건별 대응 사례와 안정화 지표를 데이터로 축적해, 인사 체계와 운영 프로세스를 지속적으로 개선해요.\n\n \n \n\n \n\n 이런 분과 함께하고 싶어요 \n\n \n\n \n BPO 사업이라는 새로운 맥락에서, 정해진 인사 체계를 그대로 적용하기보다 상황에 맞게 함께 설계하고 다듬어가는 것에 익숙하신 분을 찾고 있어요.\n\n 정해진 방식을 고집하기보다, 열린 ",
     "sourceName": "토스 공식 채용관",
-    "jobUrl": "https://toss.im/career/job-detail?job_id=5548248003",
+    "jobUrl": "https://toss.im/career/job-detail?job_id=7981484003",
     "sourceCategory": "GLOBAL_TECH",
     "isCompanyExclusive": true,
     "sourceSystem": "Toss Greenhouse ATS",
@@ -1861,7 +1861,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-18"
+    "publishedAt": "2026-12-27"
   },
   {
     "id": "woowahan-R2609008",
