@@ -1,5 +1,165 @@
 [
   {
+    "id": "alio-308489",
+    "company": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 경기서부지사] 대체근로자(체험형 청년인턴) 채용 공고",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "경기 (수도권)",
+    "commuteMinutes": 50,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "비정규직 외 1",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 경기서부지사] 대체근로자(체험형 청년인턴) 채용 공고\n고용형태: 비정규직 외 1\n근무지: 경기",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308489",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-30"
+  },
+  {
+    "id": "alio-308488",
+    "company": "한국장애인고용공단",
+    "title": "[한국장애인고용공단 경기동부지사] 대체근로자(체험형 청년인턴) 채용 공고",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "경기 (수도권)",
+    "commuteMinutes": 50,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "비정규직 외 1",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국장애인고용공단\n공고명: [한국장애인고용공단 경기동부지사] 대체근로자(체험형 청년인턴) 채용 공고\n고용형태: 비정규직 외 1\n근무지: 경기",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308488",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-30"
+  },
+  {
+    "id": "alio-308512",
+    "company": "한국보훈복지의료공단",
+    "title": "[수원보훈요양원] 체험형 청년인턴(장애인) 채용 공고",
+    "canonicalRole": "청년인턴/행정지원",
+    "occupation": "PLANNING",
+    "industry": "공공기관 / 공기업",
+    "location": "경기 (수도권)",
+    "commuteMinutes": 50,
+    "salaryMinManwon": 2500,
+    "salaryMaxManwon": 2800,
+    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
+    "salaryTier": "A",
+    "minYears": 0,
+    "maxYears": 2,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "청년인턴(체험형)",
+      "신입/인턴"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국보훈복지의료공단\n공고명: [수원보훈요양원] 체험형 청년인턴(장애인) 채용 공고\n고용형태: 청년인턴(체험형)\n근무지: 경기",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308512",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": true,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-30"
+  },
+  {
+    "id": "alio-308499",
+    "company": "국민연금공단",
+    "title": "2026년도 제3차 국민연금공단 기금운용본부 기금운용직 채용공고",
+    "canonicalRole": "공공 재무/예산관리",
+    "occupation": "FINANCE",
+    "industry": "공공기관 / 공기업",
+    "location": "전북 (지방 본사/지사)",
+    "commuteMinutes": 75,
+    "salaryMinManwon": 4200,
+    "salaryMaxManwon": 4800,
+    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
+    "salaryTier": "A",
+    "minYears": 2,
+    "maxYears": 6,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "공공기관",
+      "ALIO 경영공시",
+      "정규직",
+      "경력"
+    ],
+    "pros": [
+      "기획재정부 ALIO 100% 실공시 데이터",
+      "고용 안정성 및 정시퇴근 보장"
+    ],
+    "gaps": [
+      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
+    ],
+    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 국민연금공단\n공고명: 2026년도 제3차 국민연금공단 기금운용본부 기금운용직 채용공고\n고용형태: 정규직 (정규직)\n근무지: 전북",
+    "sourceName": "기획재정부 ALIO 공시망",
+    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308499",
+    "sourceCategory": "PUBLIC",
+    "isCompanyExclusive": true,
+    "sourceSystem": "ALIO 오픈 공시망",
+    "isEntryLevel": false,
+    "jobCategory": "FINANCE",
+    "publishedAt": "2026-12-30"
+  },
+  {
     "id": "alio-308398",
     "company": "한국장애인개발원",
     "title": "[제2026-129호] 2026년도 제8차 경상북도장애아동·발달장애인지원센터 장애아동지원팀 육아휴직 대체인력, 체험형 청년인턴(장애인 제한경쟁) 채용 공고",
@@ -37,127 +197,7 @@
     "sourceSystem": "ALIO 오픈 공시망",
     "isEntryLevel": true,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-29"
-  },
-  {
-    "id": "alio-308401",
-    "company": "국토연구원",
-    "title": "2026년 3급행정원(일반행정) 공개채용",
-    "canonicalRole": "공공행정·경영기획",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "세종 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 4200,
-    "salaryMaxManwon": 4800,
-    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
-    "salaryTier": "A",
-    "minYears": 2,
-    "maxYears": 6,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "정규직",
-      "경력"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 국토연구원\n공고명: 2026년 3급행정원(일반행정) 공개채용\n고용형태: 정규직 (정규직)\n근무지: 세종",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308401",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": false,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-29"
-  },
-  {
-    "id": "alio-308404",
-    "company": "국토연구원",
-    "title": "2026년 3급행정원(정보보안·개인정보보호) 공개채용",
-    "canonicalRole": "공공 ICT/전산관리",
-    "occupation": "TECH",
-    "industry": "공공기관 / 공기업",
-    "location": "세종 (지방 본사/지사)",
-    "commuteMinutes": 75,
-    "salaryMinManwon": 4200,
-    "salaryMaxManwon": 4800,
-    "salaryDisplay": "4,200 ~ 4,800만 원 (ALIO 신입 초임 공시)",
-    "salaryTier": "A",
-    "minYears": 2,
-    "maxYears": 6,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "정규직",
-      "경력"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 국토연구원\n공고명: 2026년 3급행정원(정보보안·개인정보보호) 공개채용\n고용형태: 정규직 (정규직)\n근무지: 세종",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308404",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": false,
-    "jobCategory": "TECH",
-    "publishedAt": "2026-12-29"
-  },
-  {
-    "id": "alio-308428",
-    "company": "한국고용노동교육원",
-    "title": "2027년 한국고용노동교육원 제1차 계약직(일반, 체험형 청년인턴) 채용 공고",
-    "canonicalRole": "청년인턴/행정지원",
-    "occupation": "PLANNING",
-    "industry": "공공기관 / 공기업",
-    "location": "경기 (수도권)",
-    "commuteMinutes": 50,
-    "salaryMinManwon": 2500,
-    "salaryMaxManwon": 2800,
-    "salaryDisplay": "월 206~230만 원 (청년인턴 공시 처우)",
-    "salaryTier": "A",
-    "minYears": 0,
-    "maxYears": 2,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "공공기관",
-      "ALIO 경영공시",
-      "비정규직 외 1",
-      "신입/인턴"
-    ],
-    "pros": [
-      "기획재정부 ALIO 100% 실공시 데이터",
-      "고용 안정성 및 정시퇴근 보장"
-    ],
-    "gaps": [
-      "공공기관 NCS 및 블라인드 채용 전형 준비 필요"
-    ],
-    "rawText": "[ALIO 공공기관 채용정보]\n기관명: 한국고용노동교육원\n공고명: 2027년 한국고용노동교육원 제1차 계약직(일반, 체험형 청년인턴) 채용 공고\n고용형태: 비정규직 외 1\n근무지: 경기",
-    "sourceName": "기획재정부 ALIO 공시망",
-    "jobUrl": "https://job.alio.go.kr/recruitview.do?idx=308428",
-    "sourceCategory": "PUBLIC",
-    "isCompanyExclusive": true,
-    "sourceSystem": "ALIO 오픈 공시망",
-    "isEntryLevel": true,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5280",
@@ -196,7 +236,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5279",
@@ -235,7 +275,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5278",
@@ -274,7 +314,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5277",
@@ -313,7 +353,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5276",
@@ -352,7 +392,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5275",
@@ -391,7 +431,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5273",
@@ -430,7 +470,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5272",
@@ -469,7 +509,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5267",
@@ -508,7 +548,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": true,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "deloitte-5264",
@@ -547,7 +587,7 @@
     "sourceSystem": "WiseRecruit2 ATS",
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
-    "publishedAt": "2026-12-29"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "toss-7825510003",
@@ -1586,7 +1626,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-28"
+    "publishedAt": "2026-12-30"
   },
   {
     "id": "daangn-6645636003",
@@ -1703,7 +1743,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "HR",
-    "publishedAt": "2026-12-23"
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "daangn-6043519003",
@@ -1742,7 +1782,7 @@
     "sourceSystem": "Greenhouse ATS",
     "isEntryLevel": false,
     "jobCategory": "TECH",
-    "publishedAt": "2026-12-18"
+    "publishedAt": "2026-12-29"
   },
   {
     "id": "daangn-6640363003",
@@ -1782,6 +1822,45 @@
     "isEntryLevel": false,
     "jobCategory": "TECH",
     "publishedAt": "2026-12-29"
+  },
+  {
+    "id": "woowahan-R2612025",
+    "company": "우아한형제들 (배달의민족)",
+    "title": "사업기획(로봇배달 사업계획·손익관리)",
+    "canonicalRole": "사업기획(로봇배달 사업계획·손익관리)",
+    "occupation": "PLANNING",
+    "industry": "IT / 이커머스 플랫폼",
+    "location": "서울 송파구 올림픽로 (잠실)",
+    "commuteMinutes": 52,
+    "salaryMinManwon": 6500,
+    "salaryMaxManwon": 9500,
+    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
+    "salaryTier": "B",
+    "minYears": 5,
+    "maxYears": 15,
+    "hasFixedOT": false,
+    "fixedOTHours": 0,
+    "tags": [
+      "플랫폼",
+      "정규직",
+      "경력 5년+"
+    ],
+    "pros": [
+      "주 35시간 유연근무제 및 비포괄임금",
+      "대규모 커머스·배달 트래픽/운영 환경"
+    ],
+    "gaps": [
+      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
+    ],
+    "rawText": "[우아한형제들 정규직 채용]\n사업기획(로봇배달 사업계획·손익관리)",
+    "sourceName": "우아한형제들 채용관",
+    "jobUrl": "https://career.woowahan.com/recruitment/R2612025/detail",
+    "sourceCategory": "GLOBAL_TECH",
+    "isCompanyExclusive": true,
+    "sourceSystem": "Woowahan ATS",
+    "isEntryLevel": false,
+    "jobCategory": "PLANNING",
+    "publishedAt": "2026-12-30 13:22:41"
   },
   {
     "id": "woowahan-R2609008",
@@ -1977,45 +2056,6 @@
     "isEntryLevel": false,
     "jobCategory": "FINANCE",
     "publishedAt": "2026-12-22 00:28:20"
-  },
-  {
-    "id": "woowahan-R2606014",
-    "company": "우아한형제들 (배달의민족)",
-    "title": "사업기획(로봇사업 전략)",
-    "canonicalRole": "사업기획(로봇사업 전략)",
-    "occupation": "PLANNING",
-    "industry": "IT / 이커머스 플랫폼",
-    "location": "서울 송파구 올림픽로 (잠실)",
-    "commuteMinutes": 52,
-    "salaryMinManwon": 6500,
-    "salaryMaxManwon": 9500,
-    "salaryDisplay": "6,500 ~ 9,500만 원 (주 35h/비포괄 기준 협의)",
-    "salaryTier": "B",
-    "minYears": 5,
-    "maxYears": 15,
-    "hasFixedOT": false,
-    "fixedOTHours": 0,
-    "tags": [
-      "플랫폼",
-      "정규직",
-      "경력 5년+"
-    ],
-    "pros": [
-      "주 35시간 유연근무제 및 비포괄임금",
-      "대규모 커머스·배달 트래픽/운영 환경"
-    ],
-    "gaps": [
-      "서류 및 1~2차 실무 심층 인터뷰 대비 필요"
-    ],
-    "rawText": "[우아한형제들 정규직 채용]\n사업기획(로봇사업 전략)",
-    "sourceName": "우아한형제들 채용관",
-    "jobUrl": "https://career.woowahan.com/recruitment/R2606014/detail",
-    "sourceCategory": "GLOBAL_TECH",
-    "isCompanyExclusive": true,
-    "sourceSystem": "Woowahan ATS",
-    "isEntryLevel": false,
-    "jobCategory": "PLANNING",
-    "publishedAt": "2026-12-22 00:27:33"
   },
   {
     "id": "woowahan-R2611007",
